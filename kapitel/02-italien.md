@@ -1,4 +1,4 @@
-# Kapitel 2: Italien, das es so nicht gibt
+# Kapitel 3: Italien, das es so nicht gibt
 
 Italien ist für uns Deutsche kein Land. Italien ist ein Gefühl. Und dieses Gefühl besteht zu einem nicht unerheblichen Teil aus Sahne.
 
@@ -31,6 +31,10 @@ Warum musste die Carbonara bei uns Sahne bekommen? Weil Sahne für Deutsche Sich
 Dazu kommt die Sehnsucht. Italien war für die Deutschen der fünfziger und sechziger Jahre der erste Urlaub überhaupt. Rimini, Gardasee, zum ersten Mal Meer, zum ersten Mal Pizza. Diese Generation hat Italien nicht nur bereist, sie hat es sich einverleibt, und zu Hause musste es weitergehen, irgendwie, mit dem, was der Supermarkt hergab. Kochschinken statt Guanciale, Sahne statt Eigelb, Ananas aus der Dose statt frischer Zutaten. Das war kein Verrat an Italien. Das war Heimweh nach einem Land, in dem man gar nicht wohnte.
 
 Und genau deshalb verteidigen wir unsere Versionen so heftig. Wer sagt, Carbonara gehöre ohne Sahne, der sagt gefühlt auch: Deine Kindheit war falsch, dein Urlaub war falsch, deine Mutter hat falsch gekocht. Kein Wunder, dass da die Emotionen hochkochen, schneller als jedes Nudelwasser.
+
+## Meine Geschichte
+
+*Hier kommt Sonjas eigene Italien-Geschichte hin: der erste Urlaub, die erste Pizza, der Cappuccino zur falschen Zeit.*
 
 ## Restaurant-Tipps zu diesem Kapitel
 
