@@ -104,3 +104,13 @@ Gerichte und Fragen zum Recherchieren:
 - Kanelbullar und Fika: Zimtschnecken und Kaffeepause als Lebensgefühl
 - Gravlax, Surströmming, Julbord
 - Psychologie: Hygge, Lagom und IKEA, Skandinavien als deutsches Wohlfühlklischee
+
+## Der Balkan
+
+- Ćevapi: Wort von osmanisch kebap, Grilltradition aus Leskovac und Sarajevo, jede Stadt beansprucht das Original
+- Pljeskavica, Burek (in Bosnien nur mit Fleisch, sonst Pita), Sarma und Japrak als osmanisches Erbe
+- Ajvar: Name vom türkischen Wort für Kaviar, Herkunftsstreit zwischen den Balkanländern
+- Balkanplatte: deutsche Restaurant-Erfindung der siebziger Jahre, alles vom Grill auf einem Teller mit Pommes und Djuvec-Reis
+- Jugoslawische Gastarbeiter brachten die Küche ab den sechziger Jahren nach Deutschland, Balkan-Grill war eine der ersten Gastarbeiterküchen
+- Sonjas eigene Geschichte: Weihnachten 2026 in Sarajevo und Mostar, Sarma bei Nanina Kuhinja, Japrak bei Kaldrma
+- Psychologie: Urlaub an der Adria, große Portionen, Fleisch als Fest, der Balkan als deutsches Sehnsuchts- und Klischeeland
