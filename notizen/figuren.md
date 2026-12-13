@@ -1,10 +1,11 @@
-# Figuren
+# Steckbriefe der Gerichte
 
-## Hauptfigur
+Für jedes Gericht:
 
 - Name:
-- Alter:
-- Aussehen:
-- Charakter:
-- Was will sie / er?
-- Wovor hat sie / er Angst?
+- Halten wir für Küche aus:
+- Wirklich erfunden / angepasst in:
+- Von wem und wann:
+- Was ist am deutschen Original anders?
+- Was isst man im angeblichen Heimatland stattdessen?
+- Meine eigene Geschichte dazu:
