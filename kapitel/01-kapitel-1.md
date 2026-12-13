@@ -1,4 +1,4 @@
-# Kapitel 1: Mit allem und scharf?
+# Kapitel 2: Mit allem und scharf?
 
 Man muss sich das mal vorstellen. Man fährt nach Bologna. Nicht aus Versehen, man hat das geplant. Man sitzt in einer Trattoria, die Karte ist auf Italienisch, was man so halb versteht, und man bestellt das Sicherste, was die italienische Küche zu bieten hat. Das Gericht, das man zu Hause schon ungefähr vierhundertmal gegessen hat. Spaghetti Bolognese.
 

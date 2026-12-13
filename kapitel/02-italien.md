@@ -38,7 +38,7 @@ Ich habe in Italien einmal nach dem Abendessen einen Cappuccino bestellt. Es war
 
 Ich habe ihn getrunken. Er war gut. Und ich habe mich ein bisschen geschämt, aber nur ein bisschen, denn Scham und Sahne vertragen sich schlecht. Seitdem bestelle ich in Italien Espresso nach dem Essen, klein und schwarz und ernst, und fühle mich dabei sehr erwachsen. Zu Hause trinke ich Cappuccino um halb vier zum Kuchen. Beides ist richtig. Man muss nur wissen, in welchem Land man gerade ist.
 
-## Restaurant-Tipps zu diesem Kapitel
+## Restauranttipps zu diesem Kapitel
 
 - In Rom: Carbonara nur dort bestellen, wo Guanciale auf der Karte steht und Sahne nicht. Steht „con panna“ dabei, weitergehen.
 - In Italien allgemein: Für scharfe Salami auf der Pizza eine Diavola bestellen. Pizza Peperoni bringt Paprika, und das Gesicht dazu möchte man sich ersparen.
