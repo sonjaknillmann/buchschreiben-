@@ -56,3 +56,20 @@ Gerichte und Fragen zum Recherchieren:
 - 1970 erste Tiefkühlpizza in deutschen Supermärkten, 1971 Backmischungen
 - Psychologie: Sicherheit und Standardisierung, Kochen ohne Angst vor dem Scheitern, die Marke als Vertrauensperson
 - Frage: Wie viel deutsche Küche ist eigentlich Tütchenküche?
+
+## Frankreich
+
+- Croissant: Wiener Kipferl, August Zang brachte es 1838/39 nach Paris, französische Bäcker machten Plunderteig daraus; in Frankreich heißt feines Gebäck bis heute viennoiserie, also Wienerisches
+- Pommes frites: Belgien beansprucht die Erfindung, Frankreich den Namen
+- Flammkuchen: Elsass, bei uns oft mit allem belegt, was der Kühlschrank hergibt
+- Französisches Restaurant in Deutschland: Zwiebelsuppe überbacken, Schnecken, Chateaubriand für zwei, Kerzenlicht und Akkordeon
+- Psychologie: Frankreich als Sehnsuchtsland der Eleganz, wir wollten dazugehören, aber bitte mit Sahne
+
+## Spanien
+
+- Paella Valenciana: Kaninchen, Huhn, Bohnen, Schnecken, keine Meeresfrüchte, keine Chorizo, mittags, nicht abends
+- Paella mixta mit Hühnchen und Garnelen: Touristenversion
+- Sangria: In Spanien eher Touristengetränk, Spanier trinken tinto de verano
+- Tapas: In Deutschland oft als Hauptgericht mit Brotkorb, in Spanien kleine Häppchen zum Getränk
+- Aioli: Bei uns oft Mayonnaise mit Knoblauch aus dem Eimer
+- Psychologie: Mallorca, Ballermann und die deutsche Urlaubsküche, Spanien als verlängertes Deutschland mit Sonne
