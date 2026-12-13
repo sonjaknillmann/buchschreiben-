@@ -8,7 +8,7 @@
 
 - Zielgruppe: Alle, die gern essen, gern reisen und gern lachen; auch als Geschenkbuch
 - Ton: trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu, aufklärend, nie belehrend, ausdrücklich nicht wie Oliver Pocher
-- Umfang: etwa 220 bis 260 Seiten, 20 Kapitel plus Vorwort und Schluss
+- Umfang: etwa 280 bis 340 Seiten, 26 Kapitel plus Vorwort und Schluss
 - Jedes Kapitel: Mythos, Entstehung und Erfinder, das Original, Psychologie dahinter, eine persönliche Geschichte von Sonja und Restaurant-Tipps (wo das Original am besten schmeckt, was man bestellt und was man lässt)
 - Optional pro Kapitel: ein Rezept-Paar, deutsche Version gegen Original
 - Noch zu entscheiden: Rezepte ja oder nein, endgültiger Titel, privat oder öffentlich schreiben
@@ -34,7 +34,13 @@
 15. Die DDR-Küche der Erfindungen – Jägerschnitzel aus Jagdwurst, Soljanka, Grilletta, Erfindungen aus Mangel
 18. Prost, Deutschland – Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss, Hugo
 19. Dr. Oetker und die Tütchenküche – Backin 1893, Puddingpulver, erste Tiefkühlpizza 1970, Psychologie der gelingsicheren Küche
-20. Schluss: Und trotzdem lecker – Warum die erfundenen Gerichte längst unsere eigene Küche sind
+20. Österreich und die Schweiz, unsere Nachbarn – Wiener Schnitzel, Sachertorte, Fondue, Raclette, Rösti
+21. Portugal, das vergessene Land – Pastel de Nata, Bacalhau, Francesinha
+22. Großbritannien und Irland – Fish and Chips, Irish Stew, Guinness
+23. Ungarn und Tschechien – Gulasch, Paprika, Knödel, Bier
+24. Belgien, klein und frittiert – Pommes, Waffeln, Pralinen, Moules-frites
+25. Der Rest von Europa – Bulgarien, Rumänien, Ukraine, Baltikum, Finnland, Island, Malta, Zypern, Albanien
+26. Schluss: Und trotzdem lecker – Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 ## Arbeitsphasen
 
@@ -51,7 +57,7 @@
 - [ ] Pro Kapitel mindestens eine persönliche Szene
 
 ### Phase 3: Kapitel schreiben
-- [ ] Kapitel 3 bis 20, jedes mit Recherche zu Entstehung und Erfinder
+- [ ] Kapitel 3 bis 26, jedes mit Recherche zu Entstehung und Erfinder
 - [ ] Quellen pro Kapitel in den Notizen festhalten
 - [ ] Psychologie-Teil in jedem Kapitel
 - [ ] Tempo: ein Kapitel pro Woche ist realistisch, schneller geht auch

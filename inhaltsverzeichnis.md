@@ -67,7 +67,25 @@ Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss und Hugo
 **Kapitel 19: Dr. Oetker und die Tütchenküche**
 Backin, Puddingpulver und die erste Tiefkühlpizza: Wie ein Apotheker aus Bielefeld die deutsche Küche standardisierte
 
-**Kapitel 20: Und trotzdem lecker**
+**Kapitel 20: Österreich und die Schweiz, unsere Nachbarn**
+Wiener Schnitzel aus Mailand, Sachertorte, Fondue, Raclette und Rösti
+
+**Kapitel 21: Portugal, das vergessene Land**
+Pastel de Nata, Bacalhau, Francesinha und der Kaffee danach
+
+**Kapitel 22: Großbritannien und Irland**
+Fish and Chips, Irish Stew, Guinness und die Küche, über die alle lachen und die trotzdem jeder kennt
+
+**Kapitel 23: Ungarn und Tschechien**
+Gulasch, Paprika aus Amerika, Knödel, Bier und die deftige Mitte Europas
+
+**Kapitel 24: Belgien, klein und frittiert**
+Pommes, Waffeln, Pralinen, Moules-frites und das Land, das alles besser kann, als wir denken
+
+**Kapitel 25: Der Rest von Europa**
+Bulgarien, Rumänien, Ukraine, Baltikum, Finnland, Island, Malta, Zypern und Albanien
+
+**Kapitel 26: Und trotzdem lecker**
 Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 **Anhang**

@@ -124,3 +124,15 @@ Gerichte und Fragen zum Recherchieren:
 - Hartschalen-Tacos: US-Erfindung, in Mexiko sind Tacos weich und klein
 - Burrito: nordmexikanisch, in der Riesenform amerikanisch
 - Psychologie: Mexiko als deutsches Klischee aus Sombrero, Tequila und Schärfe, Tex-Mex als bequeme Version
+
+## Fehlende Länder Europas
+
+- Österreich: Wiener Schnitzel und die Radetzky-Legende aus Mailand, Sachertorte und der Streit ums Rezept, Kaiserschmarrn
+- Schweiz: Fondue als Käsewerbung, Raclette, Rösti, Toblerone, Schokolade
+- Portugal: Pastel de Nata aus dem Kloster, Bacalhau in 365 Varianten, Francesinha aus Porto
+- Großbritannien: Fish and Chips mit jüdischen und portugiesischen Wurzeln, Chicken Tikka Masala, Full English
+- Irland: Irish Stew, Soda Bread, Guinness, Colcannon
+- Ungarn: Gulasch ist eigentlich Suppe, Paprika kam aus Amerika, Lángos
+- Tschechien: Knödel, Svíčková, Bier, Trdelník als Touristenfalle aus der Slowakei
+- Belgien: Pommes, Lütticher und Brüsseler Waffeln, Pralinen von Neuhaus, Moules-frites
+- Rest: Shopska aus Bulgarien, Mici aus Rumänien, Borschtsch aus der Ukraine, Skyr aus Island, Pastizzi aus Malta, Halloumi aus Zypern
