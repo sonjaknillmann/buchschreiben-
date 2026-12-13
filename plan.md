@@ -15,14 +15,13 @@
 
 ## Kapitelplan
 
-1. Einleitung: Mit allem und scharf? – fertig als Entwurf
-2. Italien, das es so nicht gibt – Spaghetti Bolognese, Carbonara, Pizza Hawaii, Cappuccino – fertig als Entwurf
-3. Frankreich, mon amour, aber bitte mit Sahne – Croissant aus Wien, Pommes aus Belgien, Flammkuchen
-4. Spanien ohne Sangria – Paella ohne Meeresfrüchte, Sangria, Tapas, Aioli
-5. Niederlande, frittiert und mit Soße – Frikandel, Kroket, Bitterballen, Pommes Oorlog, Vla, Rijsttafel
-6. Osten auf dem Teller – Russland und Polen, Soljanka, Borschtsch, Piroggen, Bigos, Russischer Zupfkuchen
-7. Skandinavien, hyggelig und erfunden – Norwegen, Schweden, Dänemark, Köttbullar, Smørrebrød, Wienerbrød
-8. Der Döner ist ein Berliner – Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter, Psychologie des Essens auf die Hand
+2. Einleitung: Mit allem und scharf? – fertig als Entwurf
+3. Italien, das es so nicht gibt – Spaghetti Bolognese, Carbonara, Pizza Hawaii, Cappuccino – fertig als Entwurf
+4. Frankreich, mon amour, aber bitte mit Sahne – Croissant aus Wien, Pommes aus Belgien, Flammkuchen
+5. Spanien ohne Sangria – Paella ohne Meeresfrüchte, Sangria, Tapas, Aioli
+6. Niederlande, frittiert und mit Soße – Frikandel, Kroket, Bitterballen, Pommes Oorlog, Vla, Rijsttafel
+7. Osten auf dem Teller – Russland und Polen, Soljanka, Borschtsch, Piroggen, Bigos, Russischer Zupfkuchen
+8. Skandinavien, hyggelig und erfunden – Norwegen, Schweden, Dänemark, Köttbullar, Smørrebrød, Wienerbrød
 9. Griechenland auf dem Teller – Gyrosteller mit Pommes, Tsatsiki, Ouzo aufs Haus, Psychologie von Preis und Sättigung
 10. Der Balkan, wie wir ihn uns grillen – Ćevapi, Pljeskavica, Burek, Sarma, Japrak, Ajvar, Balkanplatte
 11. Toast Hawaii und die Ananas-Jahre – Clemens Wilmenrod 1955, Fernsehkoch und Nachkriegssehnsucht, Hawaiischnitzel

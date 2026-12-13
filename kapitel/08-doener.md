@@ -1,4 +1,4 @@
-# Kapitel 8: Der Döner ist ein Berliner
+# Kapitel 1: Der Döner ist ein Berliner
 
 „Mit allem und scharf?“
 

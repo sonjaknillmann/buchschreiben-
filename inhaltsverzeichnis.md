@@ -10,29 +10,29 @@ Von Sonja Knillmann
 **Vorwort: Jahrgang 1977**
 Kindheit mit Toast Hawaii, Miracoli und Spaghettieis
 
-**Kapitel 1: Mit allem und scharf?**
+**Kapitel 1: Der Döner ist ein Berliner**
+Mit allem und scharf, Kadir Nurman, Bahnhof Zoo und warum der Döner im Brot eine deutsche Erfindung ist
+
+**Kapitel 2: Mit allem und scharf?**
 Warum uns das Thema im Urlaub immer wieder einholt
 
-**Kapitel 2: Italien, das es so nicht gibt**
+**Kapitel 3: Italien, das es so nicht gibt**
 Spaghetti Bolognese, Carbonara mit Sahne, Pizza Hawaii und Cappuccino nach dem Essen
 
-**Kapitel 3: Frankreich, mon amour, aber bitte mit Sahne**
+**Kapitel 4: Frankreich, mon amour, aber bitte mit Sahne**
 Croissant aus Wien, Pommes aus Belgien, Flammkuchen aus dem Elsass und die deutsche Sehnsucht nach der Grande Nation
 
-**Kapitel 4: Spanien ohne Sangria**
+**Kapitel 5: Spanien ohne Sangria**
 Paella ohne Meeresfrüchte, Tapas, Aioli und was der Ballermann aus der spanischen Küche gemacht hat
 
-**Kapitel 5: Niederlande, frittiert und mit Soße**
+**Kapitel 6: Niederlande, frittiert und mit Soße**
 Frikandel, Kroket, Bitterballen, Pommes Oorlog, Vla und die Rijsttafel aus der Kolonialzeit
 
-**Kapitel 6: Osten auf dem Teller**
+**Kapitel 7: Osten auf dem Teller**
 Russland und Polen: Soljanka aus der DDR-Kantine, Borschtsch aus der Ukraine, Piroggen, Bigos und Russischer Zupfkuchen aus Deutschland
 
-**Kapitel 7: Skandinavien, hyggelig und erfunden**
+**Kapitel 8: Skandinavien, hyggelig und erfunden**
 Norwegen, Schweden und Dänemark: Köttbullar, Smørrebrød, Wienerbrød und das IKEA-Gefühl
-
-**Kapitel 8: Der Döner ist ein Berliner**
-Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter
 
 **Kapitel 9: Griechenland auf dem Teller**
 Gyrosteller mit Pommes, Tsatsiki und Ouzo aufs Haus
