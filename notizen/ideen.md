@@ -19,3 +19,14 @@ Gerichte und Fragen zum Recherchieren:
 - Paella: Original aus Valencia ohne Meeresfrüchte
 - Cappuccino: In Italien nur morgens, nie nach dem Essen
 - Frage: Welche Gerichte habe ich selbst im Urlaub falsch bestellt?
+
+## Psychologie – wiederkehrende Motive
+
+- **Sehnsucht:** Das Gericht ist ein kleiner Urlaub für zu Hause (Italien, Hawaii, Griechenland)
+- **Gewohnheit:** Was man als Kind gegessen hat, gilt als echt (Mere-Exposure-Effekt)
+- **Anpassung:** Gastarbeiter und Köche kochten, was die Deutschen mochten – mild, cremig, reichlich, nicht zu fremd
+- **Sicherheit:** Sahne, Käse und Soße, die man sehen kann; nichts Unbekanntes auf dem Teller
+- **Eile:** Essen auf die Hand für ein Land, das keine Zeit hat (Döner)
+- **Preis und Sättigung:** Viel auf dem Teller fürs Geld (Gyrosteller mit Pommes)
+- **Exotik aus der Dose:** Ananas als bezahlbares Fernweh der Nachkriegszeit
+- **Identität:** Die erfundenen Gerichte sind längst unsere eigenen geworden – Kritik daran fühlt sich an wie Kritik an der eigenen Kindheit

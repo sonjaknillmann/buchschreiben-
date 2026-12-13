@@ -25,3 +25,11 @@ Denn hinter jedem dieser Gerichte steckt jemand, der sich was überlegt hat. Ein
 Also schauen wir uns das an, Gericht für Gericht. Was wir denken, woher es kommt. Woher es wirklich kommt. Und was man im angeblichen Heimatland stattdessen isst, falls man mal da ist und sich nicht blamieren will.
 
 Fangen wir in Bologna an. Bestellen Sie Tagliatelle al ragù. Der Kellner wird sich freuen. Und Sie auch, versprochen.
+
+## Die Psychologie dahinter
+
+Warum glauben wir eigentlich so fest an diese Gerichte? Weil Essen für uns nie nur Essen ist. Ein Gericht mit einem fremden Namen ist ein kleiner Urlaub, den man sich leisten kann, auch wenn der große Urlaub nicht drin ist. Spaghetti Bolognese klingt nach Italien, nach Sonne, nach einem Leben, in dem man mittags nicht im Büro sitzt. Dass das Gericht so in Italien gar nicht existiert, stört dabei wenig. Wir essen nicht die Wahrheit. Wir essen das Gefühl.
+
+Dazu kommt: Was man oft gegessen hat, hält man für richtig. Psychologen nennen das den Mere-Exposure-Effekt, aber man kann es auch einfacher sagen: Kindheit gewinnt immer. Wer mit Sahne-Carbonara aufgewachsen ist, für den ist Sahne-Carbonara die echte, und alles andere ist eine komische Variante. Der Gaumen ist ein Gewohnheitstier mit erstaunlich festen Überzeugungen.
+
+Und dann ist da noch die Anpassung. Die Köche, die diese Gerichte erfunden haben, waren keine Betrüger. Sie waren Pragmatiker. Sie haben gemerkt, was die Deutschen mögen – reichlich, mild, cremig, süßlich, nicht zu fremd – und sie haben ihre Küche so lange umgebaut, bis sie passte. Das ist keine Fälschung. Das ist Überleben, Geschäftssinn und, wenn man ehrlich ist, auch ein bisschen Liebe. Man kocht für die Menschen, die da sind, nicht für die, die man zurückgelassen hat.

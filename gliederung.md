@@ -4,6 +4,13 @@
 
 Um Essen, das Deutsche für original Länderküche halten, das aber in Wirklichkeit für Deutschland erfunden oder an den deutschen Geschmack angepasst wurde. Jedes Kapitel nimmt ein Gericht auseinander: Was denken wir, woher es kommt? Wo kommt es wirklich her? Und was isst man im angeblichen Heimatland stattdessen?
 
+## Aufbau jedes Kapitels
+
+1. Der Mythos: Was wir glauben
+2. Die Entstehung: Wer hat es erfunden, wann, wo, warum?
+3. Das Original: Was isst man im angeblichen Heimatland wirklich?
+4. Die Psychologie dahinter: Sehnsucht, Gewohnheit, Anpassung, Sicherheit, Preis und Sättigung
+
 ## Kapitel
 
 1. **Einleitung: Mit allem und scharf?** – Warum uns das Thema im Urlaub immer wieder einholt

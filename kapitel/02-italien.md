@@ -23,3 +23,11 @@ Und das ist ja das Rührende an der ganzen Sache. Wir meinen es gut. Wir lieben 
 Man muss das nur wissen. Dann kann man beides genießen: zu Hause die deutsche Carbonara, ohne schlechtes Gewissen, und in Rom die echte, ohne Sahne, mit dem Gefühl, gerade etwas verstanden zu haben.
 
 Nur den Cappuccino nach dem Essen, den lassen wir in Italien bitte weg. Den trinken wir zu Hause. Um halb vier. Zum Kuchen. Wie es sich gehört.
+
+## Die Psychologie dahinter
+
+Warum musste die Carbonara bei uns Sahne bekommen? Weil Sahne für Deutsche Sicherheit bedeutet. Eine Soße, die man sehen kann, die den Teller füllt, die nach was aussieht. Eigelb und Käse, die sich unsichtbar um die Nudeln legen, das ist uns zu wenig. Wir wollen die Soße sehen. Wir haben für sie bezahlt.
+
+Dazu kommt die Sehnsucht. Italien war für die Deutschen der fünfziger und sechziger Jahre der erste Urlaub überhaupt. Rimini, Gardasee, zum ersten Mal Meer, zum ersten Mal Pizza. Diese Generation hat Italien nicht nur bereist, sie hat es sich einverleibt, und zu Hause musste es weitergehen, irgendwie, mit dem, was der Supermarkt hergab. Kochschinken statt Guanciale, Sahne statt Eigelb, Ananas aus der Dose statt frischer Zutaten. Das war kein Verrat an Italien. Das war Heimweh nach einem Land, in dem man gar nicht wohnte.
+
+Und genau deshalb verteidigen wir unsere Versionen so heftig. Wer sagt, Carbonara gehöre ohne Sahne, der sagt gefühlt auch: Deine Kindheit war falsch, dein Urlaub war falsch, deine Mutter hat falsch gekocht. Kein Wunder, dass da die Emotionen hochkochen, schneller als jedes Nudelwasser.

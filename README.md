@@ -15,6 +15,14 @@ Dieses Buch geht den Gerichten nach, die wir in Deutschland ganz selbstverständ
 - `notizen/ideen.md` – Gericht-Ideen und Fragen zum Recherchieren
 - `notizen/figuren.md` – Steckbriefe der Gerichte
 
+## Konzept
+
+Jedes Kapitel klärt drei Fragen:
+
+1. **Der Mythos:** Was glauben wir Deutschen über dieses Gericht?
+2. **Die Entstehung:** Wie ist es wirklich entstanden, wer hat es erfunden, wann und warum?
+3. **Die Psychologie dahinter:** Warum wurde es an den deutschen Geschmack angepasst – und warum lieben wir es bis heute so sehr, dass wir die falsche Version für die echte halten?
+
 ## Ton
 
 Trocken witzig, mit Augenzwinkern, wie Torsten Sträter erzählt: ruhig, lakonisch, mit langen Sätzen und kleinen Abzweigungen, nie belehrend.
