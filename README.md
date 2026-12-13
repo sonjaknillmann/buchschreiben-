@@ -25,7 +25,7 @@ Jedes Kapitel klärt drei Fragen:
 
 ## Ton
 
-Trocken witzig, mit Augenzwinkern, wie Torsten Sträter erzählt: ruhig, lakonisch, mit langen Sätzen und kleinen Abzweigungen, nie belehrend.
+Trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu: lakonisch und ruhig erzählt, aber mit Biss, direkter Ansprache und satirischer Schärfe, wenn es um deutsche Selbsttäuschung geht. Nie belehrend, immer mit Augenzwinkern.
 
 ## Stand
 

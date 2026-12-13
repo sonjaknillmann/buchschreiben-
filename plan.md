@@ -7,7 +7,7 @@
 ## Ziel und Form
 
 - Zielgruppe: Alle, die gern essen, gern reisen und gern lachen; auch als Geschenkbuch
-- Ton: trocken witzig wie Torsten Sträter, aufklärend, nie belehrend
+- Ton: trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu, aufklärend, nie belehrend
 - Umfang: etwa 180 bis 220 Seiten, 12 Kapitel plus Einleitung und Schluss
 - Jedes Kapitel: Mythos, Entstehung und Erfinder, das Original, Psychologie dahinter, eine persönliche Geschichte von Sonja
 - Optional pro Kapitel: ein Rezept-Paar, deutsche Version gegen Original
