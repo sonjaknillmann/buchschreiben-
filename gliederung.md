@@ -10,6 +10,7 @@ Um Essen, das Deutsche für original Länderküche halten, das aber in Wirklichk
 2. Die Entstehung: Wer hat es erfunden, wann, wo, warum?
 3. Das Original: Was isst man im angeblichen Heimatland wirklich?
 4. Die Psychologie dahinter: Sehnsucht, Gewohnheit, Anpassung, Sicherheit, Preis und Sättigung
+5. Restaurant-Tipps: Wo das Original am besten schmeckt, was man bestellt und was man lässt
 
 ## Kapitel
 

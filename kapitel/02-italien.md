@@ -31,3 +31,11 @@ Warum musste die Carbonara bei uns Sahne bekommen? Weil Sahne für Deutsche Sich
 Dazu kommt die Sehnsucht. Italien war für die Deutschen der fünfziger und sechziger Jahre der erste Urlaub überhaupt. Rimini, Gardasee, zum ersten Mal Meer, zum ersten Mal Pizza. Diese Generation hat Italien nicht nur bereist, sie hat es sich einverleibt, und zu Hause musste es weitergehen, irgendwie, mit dem, was der Supermarkt hergab. Kochschinken statt Guanciale, Sahne statt Eigelb, Ananas aus der Dose statt frischer Zutaten. Das war kein Verrat an Italien. Das war Heimweh nach einem Land, in dem man gar nicht wohnte.
 
 Und genau deshalb verteidigen wir unsere Versionen so heftig. Wer sagt, Carbonara gehöre ohne Sahne, der sagt gefühlt auch: Deine Kindheit war falsch, dein Urlaub war falsch, deine Mutter hat falsch gekocht. Kein Wunder, dass da die Emotionen hochkochen, schneller als jedes Nudelwasser.
+
+## Restaurant-Tipps zu diesem Kapitel
+
+- In Rom: Carbonara nur dort bestellen, wo Guanciale auf der Karte steht und Sahne nicht. Steht „con panna“ dabei, weitergehen.
+- In Italien allgemein: Für scharfe Salami auf der Pizza eine Diavola bestellen. Pizza Peperoni bringt Paprika, und das Gesicht dazu möchte man sich ersparen.
+- Pizza Hawaii in Italien gar nicht erst versuchen. Nicht aus Angst vor dem Kellner, sondern aus Respekt vor dem Land, das uns die Pizza geschenkt hat.
+- Cappuccino morgens an der Bar, im Stehen, mit Cornetto. Nach dem Essen Espresso, klein und schwarz. Wer das einmal so gemacht hat, will es nie wieder anders.
+- In Deutschland: Die Sahne-Carbonara beim Italiener um die Ecke ist kein Verbrechen. Man sollte nur wissen, dass sie eine deutsche Erfindung ist, und sie als solche genießen.

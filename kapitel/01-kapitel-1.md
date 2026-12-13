@@ -33,3 +33,9 @@ Warum glauben wir eigentlich so fest an diese Gerichte? Weil Essen für uns nie 
 Dazu kommt: Was man oft gegessen hat, hält man für richtig. Psychologen nennen das den Mere-Exposure-Effekt, aber man kann es auch einfacher sagen: Kindheit gewinnt immer. Wer mit Sahne-Carbonara aufgewachsen ist, für den ist Sahne-Carbonara die echte, und alles andere ist eine komische Variante. Der Gaumen ist ein Gewohnheitstier mit erstaunlich festen Überzeugungen.
 
 Und dann ist da noch die Anpassung. Die Köche, die diese Gerichte erfunden haben, waren keine Betrüger. Sie waren Pragmatiker. Sie haben gemerkt, was die Deutschen mögen – reichlich, mild, cremig, süßlich, nicht zu fremd – und sie haben ihre Küche so lange umgebaut, bis sie passte. Das ist keine Fälschung. Das ist Überleben, Geschäftssinn und, wenn man ehrlich ist, auch ein bisschen Liebe. Man kocht für die Menschen, die da sind, nicht für die, die man zurückgelassen hat.
+
+## Restaurant-Tipps zu diesem Kapitel
+
+- In Bologna: Tagliatelle al ragù bestellen, nicht Spaghetti Bolognese. Wer es richtig machen will, sucht eine Trattoria abseits der Hauptstraßen, wo die Pasta noch von Hand ausgerollt wird.
+- In Berlin: Döner dort essen, wo das Fleisch noch selbst geschichtet wird und die Soße nicht aus dem Eimer kommt. Mit allem und scharf ist kein Qualitätsmerkmal, aber ein Bekenntnis.
+- Zu Hause: Toast Hawaii ruhig weiter essen. Aber bitte mit dem Wissen, dass es ein deutsches Gericht ist. Das macht ihn nicht schlechter. Es macht ihn ehrlicher.

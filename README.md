@@ -22,6 +22,7 @@ Jedes Kapitel klärt drei Fragen:
 1. **Der Mythos:** Was glauben wir Deutschen über dieses Gericht?
 2. **Die Entstehung:** Wie ist es wirklich entstanden, wer hat es erfunden, wann und warum?
 3. **Die Psychologie dahinter:** Warum wurde es an den deutschen Geschmack angepasst – und warum lieben wir es bis heute so sehr, dass wir die falsche Version für die echte halten?
+4. **Restaurant-Tipps:** Wo man das Original am besten isst, was man bestellen sollte und was man sich sparen kann – im Heimatland und in Deutschland.
 
 ## Ton
 
