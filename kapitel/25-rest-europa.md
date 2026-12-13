@@ -6,7 +6,7 @@ Aber ein Buch muss irgendwo aufhören, und dieses Kapitel ist der Versuch, wenig
 
 ## Der Mythos
 
-Fangen wir mit Bulgarien an. Shopska-Salat, Tomaten, Gurken, Paprika, Zwiebeln und geriebener Weißkäse obendrauf, in den Farben der bulgarischen Flagge. Das ist kein Zufall, das ist Absicht: Der Salat wurde in den 1950er Jahren von der staatlichen Tourismusbehörde erfunden, um Bulgarien ein Nationalgericht zu geben. Ein Salat als Marketing. Und es hat funktioniert: Heute kennt ihn jeder, der in Bulgarien war, und viele, die nie da waren. Das ist der Döner-Effekt, nur als Salat.
+Fangen wir mit Bulgarien an. Shopska-Salat, Tomaten, Gurken, Paprika, Zwiebeln und geriebener Weißkäse obendrauf, in den Farben der bulgarischen Flagge. Das mit der Flagge war vermutlich Zufall, den die Werbung danach gern mitnahm: Der Salat wurde Mitte der 1950er Jahre von der staatlichen Tourismusbehörde Balkantourist erfunden – 1956 stand er im staatlichen Kochbuch –, um Bulgarien ein Nationalgericht zu geben. Ein Salat als Marketing. Und es hat funktioniert: Heute kennt ihn jeder, der in Bulgarien war, und viele, die nie da waren. Das ist der Döner-Effekt, nur als Salat.
 
 Rumänien hat Mici, kleine gegrillte Hackfleischröllchen ohne Haut, mit Knoblauch und Gewürzen, die man mit Senf und Brot isst. Und Sarmale, Kohlrouladen, wie Sarma auf dem Balkan, nur rumänisch. Und Mămăligă, Maisbrei, der in Rumänien das ist, was bei uns Kartoffeln sind: Grundlage, Trost, Alltag.
 

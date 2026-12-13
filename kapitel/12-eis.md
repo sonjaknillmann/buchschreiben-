@@ -16,7 +16,7 @@ Wir haben also italienisches Eis genommen und deutsche Sorten erfunden. Das ist 
 
 ## Die Herkunft
 
-Das Spaghettieis wurde 1969 in Mannheim erfunden, von Dario Fontanella, einem Italiener in Deutschland. Er drückte Vanilleeis durch eine Spätzlepresse, legte Erdbeersoße darüber und streute weiße Schokolade als Parmesan darauf. Kinder liebten es, Erwachsene auch, sie gaben es nur nicht zu. In Italien ist das Gericht unbekannt. Es ist ein italienischer Einwanderer, der für deutsche Kinder ein italienisches Essen nachgebaut hat, das es in Italien nicht gibt. Schöner kann man dieses Buch nicht zusammenfassen.
+Das Spaghettieis wurde 1969 in Mannheim erfunden, so erzählt es Dario Fontanella, ein Italiener in Deutschland: Vanilleeis durch die Spätzlepresse, Erdbeersoße darüber, weiße Schokolade als Parmesan, inspiriert angeblich vom Mont-Blanc-Dessert. Ganz unumstritten ist das nicht – Eliano Rizzardini aus Neuss beanspruchte die Erfindung ebenfalls für sich. Zwei Italiener, ein Eis, kein Urteil. Kinder liebten es trotzdem. Erwachsene liebten es auch, sie gaben es nur nicht zu. In Italien ist das Gericht unbekannt. Es ist ein italienischer Einwanderer, der für deutsche Kinder ein italienisches Essen nachgebaut hat, das es in Italien nicht gibt. Schöner kann man dieses Buch nicht zusammenfassen.
 
 Das Fürst-Pückler-Eis ist älter. Das älteste bekannte Rezept stammt von 1839, vom preußischen Hofkoch Louis Ferdinand Jungius, benannt nach Hermann von Pückler-Muskau, einem Fürsten, der für seine Gärten und seine Eitelkeit berühmt war. Drei Schichten: Vanille, Erdbeere oder Himbeere und Schokolade. In der DDR wurde daraus eine Eistorte, die man zum Geburtstag bekam und die aussah wie ein Ziegelstein, aber schmeckte wie ein Fest.
 
@@ -28,11 +28,11 @@ Das ist die Kraft von Eis. Es konserviert nicht nur Kälte. Es konserviert Zeit.
 
 Der Schwedeneisbecher ist eine DDR-Erfindung: Vanilleeis, Apfelmus, Eierlikör und Sahne. Schweden kommt darin nicht vor. Der Name sollte vermutlich nach Urlaub klingen, nach einem Land, in das man nicht fahren konnte. Das ist die traurigste und schönste Eisgeschichte Deutschlands: Man erfand einen Eisbecher nach einem Land, das man nur aus dem Fernsehen kannte, und aß ihn in der HO-Gaststätte, während draußen die Welt geteilt war.
 
-Dazu kommen die Eissorten der Eisdiele, die wir für italienisch halten und die doch unsere sind. Malaga, mit Rumrosinen, das Kinder nicht essen durften und deshalb unbedingt wollten. Amarena, mit Kirschen. Stracciatella, das tatsächlich italienisch ist, aus Bergamo, aber bei uns zur Pflichtsorte wurde. Und die Sahne obendrauf, die wir zu jeder Kugel bestellen, als wäre Eis ohne Sahne ein halbes Eis. In Italien isst man Gelato ohne Sahne und ist glücklich. Wir brauchen die Sahne wie die Sauce auf der Carbonara. Sichtbar muss es sein. Bezahlt haben wir schließlich dafür.
+Dazu kommen die Eissorten der Eisdiele, die wir für italienisch halten und die doch unsere sind. Malaga, mit Rumrosinen, das Kinder nicht essen durften und deshalb unbedingt wollten. Amarena, mit Kirschen. Stracciatella, das tatsächlich italienisch ist, 1961 in Bergamo von Enrico Panattoni erfunden, aber bei uns zur Pflichtsorte wurde. Und die Sahne obendrauf, die wir zu jeder Kugel bestellen, als wäre Eis ohne Sahne ein halbes Eis. In Italien isst man Gelato ohne Sahne und ist glücklich. Wir brauchen die Sahne wie die Sauce auf der Carbonara. Sichtbar muss es sein. Bezahlt haben wir schließlich dafür.
 
 Und dann das Eis am Stiel vom Kiosk: Capri, orange und sauer, Nogger mit Schokolade und Nüssen, Flutschfinger in den achtziger Jahren, rot, gelb, grün, und das Eis, das man sich vom Taschengeld kaufte und im Gehen aß, während es einem über die Finger lief. Diese Namen sind für eine ganze Generation ein Passwort. Wer Capri sagt, ist sofort wieder acht Jahre alt und steht barfuß auf heißem Asphalt. Kein Therapeut kann das erklären. Kein Marketing kann das kaufen. Das ist Kindheit in Pappe verpackt.
 
-Und Softeis: erfunden in den USA in den dreißiger Jahren, aber in der DDR wurde es zum Volks-Eis, aus der Maschine, in der Waffel, für wenig Geld. Im Westen gab es dafür Capri, Nogger und Brauner Bär am Kiosk, Eis am Stiel mit Namen, die heute noch Gefühle auslösen, die kein Therapeut erklären kann.
+Und Softeis: erfunden in den USA in den dreißiger Jahren – Tom Carvel soll 1934 nach einer Panne sein schmelzendes Eis verkauft und daraus die Idee gehabt haben –, aber in der DDR wurde es zum Volks-Eis, aus der Maschine, in der Waffel, für wenig Geld. Im Westen gab es dafür Capri, Nogger und Brauner Bär am Kiosk, Eis am Stiel mit Namen, die heute noch Gefühle auslösen, die kein Therapeut erklären kann.
 
 ## Das Original
 
@@ -66,6 +66,4 @@ Ich habe als Kind einmal in Italien Spaghettieis bestellt. In einer Eisdiele am 
 - Schwedeneisbecher dort bestellen, wo er noch auf der Karte steht, und kurz an die DDR denken. Geschichte schmeckt besser mit Eierlikör.
 - Fürst-Pückler als Eistorte zum Geburtstag, wie früher. Drei Schichten, keine Diskussion.
 - Eis am Stiel vom Kiosk kaufen, Capri oder Nogger, und im Gehen essen. Man ist sofort wieder acht. Das ist billiger als jede Therapie.
-- In Italien: Pistacchio
-
 - In Italien: Pistacchio und Stracciatella, im Gehen, ohne Sahne. Man wird verstehen, warum die Italiener ihr Eis nicht zu Nudeln formen. Sie müssen nicht.

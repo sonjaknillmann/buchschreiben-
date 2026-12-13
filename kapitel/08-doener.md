@@ -4,13 +4,13 @@
 
 Drei Wörter, und jeder in Deutschland weiß, was gemeint ist. Kein Land der Welt versteht diesen Satz so wie wir. Er ist Passwort, Bestellung und Weltanschauung in einem. Mit allem heißt: Salat, Tomate, Zwiebel, Rotkohl, Sauce. Scharf heißt: ein bisschen Mut, aber bitte nicht zu viel. Wir sind schließlich nicht verrückt.
 
-Der Döner ist das deutscheste Essen, das wir haben. Er ist nur nicht deutsch. Und türkisch ist er, so wie wir ihn kennen, auch nicht. Er ist Berliner. Geboren in West-Berlin, Anfang der siebziger Jahre, in einer Stadt, die eine Insel war, voller Gastarbeiter, Studenten, Nachtschwärmer und Menschen mit Hunger und wenig Geld.
+Der Döner ist das deutscheste Essen, das wir haben. Er ist nur nicht deutsch. Und türkisch ist er, so wie wir ihn kennen, auch nicht. Er ist Berliner. Groß geworden in West-Berlin, Anfang der siebziger Jahre – wer ihn dort als Erster im Brot verkauft hat, ist bis heute umstritten –, in einer Stadt, die eine Insel war, voller Gastarbeiter, Studenten, Nachtschwärmer und Menschen mit Hunger und wenig Geld.
 
 ## Der Mythos
 
 Wir glauben, der Döner komme aus der Türkei, so wie wir ihn essen: Fleisch vom Spieß, in ein aufgeklapptes Fladenbrot gestopft, mit Salat, Tomaten, Zwiebeln und einer Sauce, die je nach Imbiss Knoblauch, Kräuter oder „scharf“ heißt und deren Rezept niemand kennt, auch nicht der, der sie macht.
 
-In der Türkei würden Sie damit auffallen. Dort isst man Döner traditionell auf dem Teller, mit Reis oder Pommes, oder als Dürüm, dünn gerollt im Yufka-Fladen. Das dicke, dreieckige Fladenbrot mit der Salatfüllung ist unsere Erfindung. Beziehungsweise die Erfindung von Menschen, die wussten, was Deutsche wollen: ein Sandwich, das eine komplette Mahlzeit ist. Mit Brot. Wir Deutschen vertrauen keinem Essen ohne Brot. Brot ist bei uns keine Beilage, Brot ist ein Sicherheitskonzept.
+In der Türkei würden Sie damit auffallen. Dort isst man Döner traditionell auf dem Teller, mit Reis oder Pommes, oder als Dürüm, dünn gerollt im Yufka-Fladen. Fleisch im Brot gab es in der Türkei zwar schon früher, aber das dicke, dreieckige Fladenbrot mit der üppigen Salatfüllung und Sauce ist vor allem unsere Form. Beziehungsweise die Form von Menschen, die wussten, was Deutsche wollen: ein Sandwich, das eine komplette Mahlzeit ist. Mit Brot. Wir Deutschen vertrauen keinem Essen ohne Brot. Brot ist bei uns keine Beilage, Brot ist ein Sicherheitskonzept.
 
 Man muss sich das einmal klarmachen: In Deutschland gibt es inzwischen mehr Dönerläden als McDonald's-Filialen, und das ist keine Niederlage für McDonald's, das ist eine Abstimmung mit den Füßen, die seit fünfzig Jahren läuft. Der Döner hat den Imbiss erobert, die Fußgängerzone, den Bahnhofsvorplatz und die Nacht. Er ist das Essen der Schichtarbeiter und der Studenten, der Taxifahrer und der Brautpaare auf dem Heimweg, die um vier Uhr morgens feststellen, dass die Hochzeit schön war, aber die Häppchen zu klein.
 
@@ -18,17 +18,17 @@ Und jeder hat seinen Laden. Nicht den besten der Stadt, das wäre zu einfach, so
 
 ## Die Herkunft
 
-Der Spieß selbst ist alt. Im Osmanischen Reich drehte sich das Fleisch schon vor Jahrhunderten, zuerst liegend, dann stehend, damit das Fett herunterlaufen und das Fleisch sich selbst begießen konnte. Bursa gilt als Heimat des İskender Kebap, benannt nach İskender Efendi im 19. Jahrhundert: dünn geschnittenes Lamm auf Fladenbrotstücken, mit Tomatensauce und geschmolzener Butter, dazu Joghurt. Ein Festessen. Kein Straßenimbiss.
+Der Spieß selbst ist alt. Im Osmanischen Reich drehte sich das Fleisch schon vor Jahrhunderten liegend über dem Feuer; stehend, so wie wir ihn kennen, wurde er erst im 19. Jahrhundert – wer ihn als Erster aufgestellt hat, ist umstritten, genannt werden İskender Efendi aus Bursa und ein Koch namens Hamdi aus Kastamonu. Bursa gilt als Heimat des İskender Kebap, benannt nach İskender Efendi: dünn geschnittenes Fleisch auf Fladenbrotstücken, mit Tomatensauce und geschmolzener Butter, dazu Joghurt. Ein Festessen. Kein Straßenimbiss.
 
 Nach Deutschland kam der Spieß mit den türkischen Gastarbeitern in den sechziger Jahren. Zuerst aßen sie ihn unter sich, in kleinen Lokalen, auf dem Teller. Dann kam jemand auf die Idee, die für Deutschland alles veränderte: Fleisch, Salat und Sauce in ein Fladenbrot. Zum Mitnehmen. In die Hand. Für Leute, die keine Zeit, kein Geld oder keine Lust auf einen Teller hatten.
 
-Wer genau der Erste war, darüber streitet man bis heute. Am bekanntesten ist Kadir Nurman, der 1972 am Bahnhof Zoo in Berlin Döner im Brot verkauft haben soll, für drei Mark. Andere Namen tauchen auf, andere Orte, andere Jahre. Das ist bei Erfindungen, die ein ganzes Land verändern, oft so. Sicher ist nur: Es war Berlin. Es waren die siebziger Jahre. Und es war eine Anpassung an uns.
+Wer genau der Erste war, darüber streitet man bis heute, und belegt ist keine der Geschichten zweifelsfrei. Am bekanntesten ist Kadir Nurman, der 1972 am Bahnhof Zoo in Berlin Döner im Brot verkauft haben soll, für eine Mark fünfzig – damals noch schlicht mit Fleisch, Zwiebeln und etwas Salat, Tomate, Rotkohl und Knoblauchsauce kamen erst später dazu. Mehmet Aygün beansprucht für sich das Jahr 1971 in Kreuzberg, Nevzat Salim sogar 1969 in Reutlingen. Das ist bei Erfindungen, die ein ganzes Land verändern, oft so. Sicher ist nur: Groß und berühmt wurde der Döner im Brot in Berlin, in den siebziger Jahren. Und er war eine Anpassung an uns.
 
 Dabei war West-Berlin der perfekte Geburtsort. Eine eingemauerte Insel, subventioniert, voller junger Leute, die nicht zur Bundeswehr wollten, voller Arbeiter, die man angeworben hatte und dann sich selbst überließ. In Kreuzberg und Neukölln lebten Menschen nebeneinander, die sich kaum verstanden, aber alle Hunger hatten. Der Döner war die erste gemeinsame Sprache. Sie bestand aus drei Wörtern und einem Nicken.
 
 Später kam der Döner in den Osten, nach der Wende, und tat dort dasselbe wie im Westen: Er fütterte Leute, die wenig Geld und viel Zukunft hatten. In manchen Kleinstädten war der Dönerladen der erste Ort, an dem man einem Menschen begegnete, der nicht von dort war. Das klingt klein. Es ist es nicht. Wer zusammen isst, oder wenigstens am selben Stehtisch steht und tropft, der hat schon mehr gemeinsam als eine Meinung.
 
-Der Döner wurde so gemacht, dass Deutsche ihn verstehen. Nicht zu fremd, nicht zu scharf, mit Salat wie ein belegtes Brot, nur warm und besser. Er war Integration, die man essen konnte. Und er war billig. Drei Mark für eine Mahlzeit, die satt machte. Das ist in Deutschland kein Detail, das ist ein Argument, das Karrieren beendet und Kulturen verbindet.
+Der Döner wurde so gemacht, dass Deutsche ihn verstehen. Nicht zu fremd, nicht zu scharf, mit Salat wie ein belegtes Brot, nur warm und besser. Er war Integration, die man essen konnte. Und er war billig. Eine Mark fünfzig für eine Mahlzeit, die satt machte. Das ist in Deutschland kein Detail, das ist ein Argument, das Karrieren beendet und Kulturen verbindet.
 
 ## Das Original
 

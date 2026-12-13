@@ -12,11 +12,11 @@ Und wir glauben, Curry sei etwas Indisches, das irgendwie auf die Wurst geraten 
 
 ## Die Herkunft
 
-Die bekannteste Geschichte geht so: Herta Heuwer, eine Berlinerin, betrieb 1949 einen Imbissstand in Charlottenburg, an der Ecke Kantstraße und Kaiser-Friedrich-Straße. Von britischen Soldaten bekam sie Currypulver und Worcestersauce, sie mischte es mit Ketchup und Tomatenmark, goss es über eine gebratene Wurst, und die Currywurst war geboren. Sie ließ sich die Sauce später patentieren, als „Chillup“, und verkaufte sie in Flaschen. Eine Frau, ein Stand, eine Erfindung, die ein Land veränderte. Das ist die Berliner Version, und sie ist gut belegt.
+Die bekannteste Geschichte geht so: Herta Heuwer, eine Berlinerin, betrieb 1949 einen Imbissstand in Charlottenburg, an der Ecke Kantstraße und Kaiser-Friedrich-Straße. Von britischen Soldaten bekam sie Currypulver und – je nach Erzählung – Ketchup oder Worcestersauce; sie selbst bestand später darauf, die Sauce aus Tomatenmark und einzelnen Gewürzen angerührt zu haben. Sie goss sie über eine gebratene Wurst, und die Currywurst war geboren, nach ihrer eigenen Angabe am 4. September 1949. Patentieren ließ sie die Sauce nie, auch wenn sie das gern so nannte: 1959 ließ sie nur die Wort-Bild-Marke „Chillup“ eintragen, das Rezept blieb ihr Geheimnis, und sie verkaufte die Sauce in Flaschen. Eine Frau, ein Stand, eine Erfindung, die ein Land veränderte. Das ist die Berliner Version, und sie ist gut belegt.
 
 Das Ruhrgebiet erzählt es anders. Dort, wo die Bergleute nach der Schicht Hunger hatten, wurde die Currywurst zur Institution, mit einer Sauce, die dicker ist, süßer, und mit Pommes, die man „Schranke“ nennt, wenn Mayo und Ketchup drauf sind. Im Ruhrgebiet ist die Currywurst kein Gericht, sie ist ein Lebensgefühl. Herbert Grönemeyer hat ein Lied darüber gesungen, und wenn ein Deutscher ein Lied über eine Wurst singt, dann ist es ernst.
 
-Wer zuerst war, Berlin oder das Ruhrgebiet, darüber streitet man bis heute. Ehrlich gesagt: Herta Heuwer in Berlin 1949 ist die am besten belegte Geschichte. Aber das Ruhrgebiet hat die Currywurst groß gemacht, zur Kultur, zum Ritual nach der Schicht. Erfunden in Berlin, geliebt im Pott. Das ist ein Kompromiss, mit dem beide leben können, auch wenn sie es nie zugeben werden.
+Wer zuerst war, Berlin oder das Ruhrgebiet, darüber streitet man bis heute – ein Buch von 2024 behauptet sogar einen Vorläufer von 1936 in Duisburg-Marxloh, Tomatensauce mit Currypulver über der Wurst. Ehrlich gesagt: Herta Heuwer in Berlin 1949 ist die am besten belegte Geschichte. Aber das Ruhrgebiet hat die Currywurst groß gemacht, zur Kultur, zum Ritual nach der Schicht. Erfunden in Berlin, geliebt im Pott. Das ist ein Kompromiss, mit dem beide leben können, auch wenn sie es nie zugeben werden.
 
 ## Das Original
 
@@ -35,7 +35,7 @@ Und dann ist da der Streit Berlin gegen Ruhrgebiet, der eigentlich kein Streit �
 
 ## Die Wurst und ihre Verwandten
 
-Man muss sich einmal klarmachen, was für eine Karriere diese Wurst gemacht hat. Sie fing an einem Stand an, zwischen Trümmern, mit einer Sauce aus dem, was britische Soldaten übrig hatten. Sie endete in einem Museum in Berlin, das von 2009 bis 2018 am Deutschen Historischen Museum lief und in dem man auf einem Wurstsofa sitzen konnte. Ein Wurstsofa. In einem Land, das sonst für seine Ernsthaftigkeit bekannt ist. Das sagt mehr über uns als jede Rede zum Tag der Deutschen Einheit.
+Man muss sich einmal klarmachen, was für eine Karriere diese Wurst gemacht hat. Sie fing an einem Stand an, zwischen Trümmern, mit einer Sauce aus dem, was britische Soldaten übrig hatten. Sie endete in einem Museum in Berlin, dem Deutschen Currywurst Museum nahe dem Checkpoint Charlie, das von 2009 bis Dezember 2018 lief und in dem man auf einem Wurstsofa sitzen konnte. Ein Wurstsofa. In einem Land, das sonst für seine Ernsthaftigkeit bekannt ist. Das sagt mehr über uns als jede Rede zum Tag der Deutschen Einheit.
 
 Dazwischen liegt alles, was Deutschland ausmacht: die Imbissbude am Bahnhof, die Kantine, der Fußballabend, die Nacht nach der Party, der Mittag auf der Baustelle. Die Currywurst ist das einzige Gericht, das in jeder Lebenslage funktioniert. Sie ist kein Gericht für besondere Anlässe. Sie ist das Gericht für alle anderen Anlässe, und das sind die meisten.
 
@@ -45,7 +45,7 @@ Dazu die Pommesfrage, die in Wahrheit eine Weltanschauungsfrage ist. Pommes rot-
 
 Und das Brötchen. In Berlin gehört zur Currywurst ein Brötchen, mit dem man die Sauce auftunkt, bis der Pappteller leer ist und man sich fragt, ob man noch eine bestellen soll. Das Brötchen ist kein Beilage, es ist ein Werkzeug. Wer es liegen lässt, hat das Prinzip nicht verstanden. Die Sauce ist das Gericht, die Wurst ist nur der Anlass. Das ist ein Satz, den man auf die Currywurst anwenden kann und auf ziemlich vieles im Leben.
 
-Es gibt sogar eine Currywurst mit Goldstaub, in einem Berliner Hotel, für Menschen, die zu viel Geld haben und zu wenig Geschmack. Und es gibt die Currywurst in der Kantine des Bundestages, wo Abgeordnete aller Parteien sie essen und sich wenigstens darin einig sind. Wenn Deutschland sich über nichts mehr einig ist, über die Currywurst ist es sich einig. Das ist keine Kleinigkeit. Das ist ein Fundament, aus Wurst und Ketchup, aber ein Fundament.
+Es soll sogar eine Currywurst mit Goldstaub gegeben haben, in einem Berliner Hotel, für Menschen, die zu viel Geld haben und zu wenig Geschmack. Und es gibt die Currywurst in Betriebskantinen im ganzen Land, wo sie jahrelang das beliebteste Kantinenessen überhaupt war. Wenn Deutschland sich über nichts mehr einig ist, über die Currywurst ist es sich einig. Das ist keine Kleinigkeit. Das ist ein Fundament, aus Wurst und Ketchup, aber ein Fundament.
 
 Und im Ausland? In London gibt es deutsche Imbisse, die Currywurst verkaufen, an Heimwehkranke und an Briten, die neugierig sind. Die Briten, deren Soldaten einst das Currypulver mitbrachten, stehen jetzt in der Schlange für das, was Berlin daraus gemacht hat. Das ist Geschichte mit Augenzwinkern: Man gibt jemandem ein Gewürz, und siebzig Jahre später kauft man das Ergebnis zurück.
 

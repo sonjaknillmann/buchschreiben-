@@ -12,7 +12,7 @@ Die Sachertorte zum Beispiel. Erfunden 1832 in Wien, angeblich vom sechzehnjähr
 
 In Deutschland gibt es Sachertorte in jedem Café, meist trocken, meist zu süß, meist ohne die Marmelade, die sie ausmacht. Wir haben den Namen übernommen und das Rezept vergessen. Das ist unsere Art der Wertschätzung: Wir kopieren die Überschrift und verlieren den Text.
 
-Die Schweiz dagegen hat uns Fondue und Raclette geschenkt, oder besser gesagt, sie hat sie uns verkauft, als Käsewerbung. Denn das Fondue, geschmolzener Käse im Topf, Brotstücke am Spieß, das ist keine uralte Bauerntradition, wie wir glauben. Es wurde in den dreißiger und vierziger Jahren von der Schweizer Käseunion beworben, um den Käseabsatz zu steigern. Ein Marketinggericht. Und es hat funktioniert, weltweit. Wir Deutschen sitzen im Winter um einen Fonduetopf, tauchen Brot in Käse und fühlen uns wie in einer Alphütte, obwohl wir in Köln in einer Mietwohnung sitzen und die Nachbarn sich fragen, warum es nach Käse riecht.
+Die Schweiz dagegen hat uns Fondue und Raclette geschenkt, oder besser gesagt, sie hat sie uns verkauft, als Käsewerbung. Denn das Fondue, geschmolzener Käse im Topf, Brotstücke am Spieß, das ist älter, als die Werbung glauben macht – Käse mit Wein wurde schon im 17. Jahrhundert beschrieben –, aber als Schweizer Nationalgericht wurde es in den dreißiger und vierziger Jahren von der Schweizer Käseunion beworben, um den Käseabsatz zu steigern. Das Gericht ist alt, der Nationalstolz ist Marketing. Und es hat funktioniert, weltweit. Wir Deutschen sitzen im Winter um einen Fonduetopf, tauchen Brot in Käse und fühlen uns wie in einer Alphütte, obwohl wir in Köln in einer Mietwohnung sitzen und die Nachbarn sich fragen, warum es nach Käse riecht.
 
 Raclette ist ähnlich: Käse schmelzen, über Kartoffeln gießen, dazu Gurken und Silberzwiebeln. Bei uns wurde daraus ein Silvester-Ritual mit kleinen Pfännchen, in denen jeder sein eigenes Essen verbrennt und es für Gemütlichkeit hält. In der Schweiz ist Raclette ein Gericht aus dem Wallis, einfach, ehrlich, ohne Pfännchen-Theater. Wir haben das Theater hinzugefügt. Das können wir gut.
 
@@ -22,7 +22,7 @@ Raclette ist ähnlich: Käse schmelzen, über Kartoffeln gießen, dazu Gurken un
 
 Die Schweiz ist das Gegenteil: klein, bergig, sparsam. Rösti, geriebene Kartoffeln, in der Pfanne gebraten, das war Bauernessen, billig und sättigend. Heute ist Rösti ein Nationalgericht, und der Röstigraben trennt die deutschsprachige von der französischsprachigen Schweiz, wenigstens im Witz. Ein Land, das seine Sprachgrenze nach einem Kartoffelgericht benennt, hat Humor. Man muss ihn nur finden.
 
-Und die Schokolade. Die Schweiz hat die Milchschokolade erfunden, Daniel Peter 1875, mit Kondensmilch von Henri Nestlé. Toblerone, die dreieckige Schokolade, kommt aus Bern. Wir Deutschen essen Schweizer Schokolade und denken, wir gönnen uns was. Dabei haben wir selbst gute Schokolade. Aber Schweizer Schokolade klingt nach Alpen und Qualität, und wir glauben an Klang.
+Und die Schokolade. Die Milchschokolade wurde nicht einfach in der Schweiz erfunden: Schon 1839 gab es sie bei Jordan & Timaeus in Dresden. Daniel Peter machte sie 1875 in der Schweiz mit Kondensmilch von Henri Nestlé groß und erfolgreich. Toblerone, die dreieckige Schokolade, kommt aus Bern. Wir Deutschen essen Schweizer Schokolade und denken, wir gönnen uns was. Dabei haben wir selbst gute Schokolade. Aber Schweizer Schokolade klingt nach Alpen und Qualität, und wir glauben an Klang.
 
 ## Das Original
 

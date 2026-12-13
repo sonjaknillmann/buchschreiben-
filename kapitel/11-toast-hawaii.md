@@ -6,7 +6,7 @@ Wer heute Toast Hawaii serviert, erntet ein Lächeln. Wer ihn 1955 servierte, er
 
 ## Der Mythos
 
-Der Toast Hawaii wurde 1955 vom Fernsehkoch Clemens Wilmenrod bekannt gemacht, dem ersten deutschen Fernsehkoch überhaupt, einem Mann, der in der Küche stand und sagte: „Ihr lieben, goldigen Menschen.“ Er zeigte den Deutschen, wie man aus Toast, Schinken, Ananas und Käse ein Gericht macht, das nach Ferne schmeckt. Die Cocktailkirsche kam später dazu, als Verzierung, als wäre das Ganze sonst nicht exotisch genug gewesen.
+Der Toast Hawaii wurde in den fünfziger Jahren vom Fernsehkoch Clemens Wilmenrod bekannt gemacht, dem ersten Fernsehkoch der Bundesrepublik, einem Mann, der in der Küche stand und sagte: „Ihr lieben, goldigen Menschen.“ Das erste gedruckte Rezept erschien 1955 in einer Edeka-Kundenzeitschrift; erfunden haben soll Wilmenrod ihn zwei Jahre vorher, aber ein Rivale namens Hans Karl Adam beanspruchte die Ehre ebenfalls, mit Ketchup obendrauf. Und die Kirsche? Sauerkirschen standen schon im Rezept von 1955 als Garnitur. Die knallrote Cocktailkirsche als Krönung kam später dazu, als wäre das Ganze sonst nicht exotisch genug gewesen.
 
 Warum Hawaii? Weil Hawaii in den fünfziger Jahren der Traum war. Palmen, Strand, Hula, ein Ort so weit weg, dass man ihn sich nur vorstellen konnte. Reisen konnte kaum jemand. Aber Ananas aus der Dose konnte man kaufen. Also legte man die Ferne auf einen Toast und überbackte sie mit Käse. Das war Fernweh für zu Hause, serviert auf einem Teller mit Goldrand.
 
@@ -20,7 +20,7 @@ Und die Ananas wurde zum Symbol dieser Jahre. Sie kam auf Toast, auf Pizza, auf 
 
 Um das zu verstehen, muss man sich Deutschland nach dem Krieg vorstellen. Jahre des Mangels, dann langsam wieder Butter, wieder Fleisch, wieder Auswahl. Und im Fernsehen stand ein Mann und kochte Dinge, die man nachkochen konnte, mit Zutaten aus dem neuen Supermarkt. Toastbrot war neu. Scheiblettenkäse war neu. Dosenananas war ein Luxus, der plötzlich bezahlbar war. Der Toast Hawaii war die perfekte Verbindung: einfach, warm, süß und salzig zugleich, und er sah aus wie etwas Besonderes.
 
-Dazu kam die Pizza Hawaii, erfunden 1962 in Kanada von einem Pizzabäcker mit griechischen Wurzeln, der eine Dose Ananas hatte und sich dachte: Warum nicht. In Deutschland wurde sie ein Hit, weil wir schon vorbereitet waren. Wer Toast Hawaii liebt, liebt auch Pizza Hawaii. Die Ananas hatte uns schon erobert, die Pizza war nur das nächste Gebiet.
+Dazu kam die Pizza Hawaii, erfunden 1962 in Chatham in Kanada von Sam Panopoulos, einem griechischen Einwanderer, der eine Dose Ananas hatte und sich dachte: Warum nicht. „Hawaiian“ stand auf der Dose, also hieß die Pizza so. Ein Etikett als Namensgeber, das passt zu dieser ganzen Geschichte. In Deutschland wurde sie ein Hit, weil wir schon vorbereitet waren. Wer Toast Hawaii liebt, liebt auch Pizza Hawaii. Die Ananas hatte uns schon erobert, die Pizza war nur das nächste Gebiet.
 
 Dazu kam die ganze Party-Kultur der Wirtschaftswunderjahre. Käseigel, bei dem Käsestücke auf Zahnstochern in einer halben Melone oder einem Kohlkopf steckten wie Stacheln. Russisch Ei, hartgekochte Eier mit Mayonnaise und Kaviarersatz. Schinkenröllchen mit Spargel aus der Dose. Bowle mit Dosenfrüchten, die so süß war, dass man nach zwei Gläsern die Welt für einen freundlichen Ort hielt. Das kalte Buffet war die deutsche Antwort auf die große Welt: Man stellte alles auf einen Tisch, was der Supermarkt hergab, und nannte es festlich.
 
@@ -32,7 +32,7 @@ Und das Hawaii-Schnitzel, paniert, mit Ananas und Käse überbacken, steht bis h
 
 In Hawaii isst man keinen Toast Hawaii. Dort isst man Poke, rohen Fisch mit Reis, Spam Musubi, eine Reiskugel mit gebratenem Dosenfleisch, das die Amerikaner mitbrachten und die Hawaiianer zu ihrem Gericht machten. Auch das ist eine Geschichte von Anpassung, nur umgekehrt. Die Ananas, die wir mit Hawaii verbinden, wurde dort in Plantagen angebaut, für den Export, für Dosen, für uns. Hawaii lieferte die Frucht und den Namen. Das Rezept lieferten wir.
 
-Und die Ananas selbst hat eine Geschichte, die weniger süß ist als ihr Geschmack. Sie kam aus Südamerika, wurde von den Spaniern und Portugiesen um die Welt gebracht und in Hawaii in riesigen Plantagen angebaut, von Arbeitern aus Japan, China, Korea und den Philippinen, die für wenig Geld in der Hitze schufteten, damit in Deutschland eine Scheibe Ananas auf einem Toast liegen konnte. James Dole gründete 1901 seine Ananasfirma auf Hawaii und machte die Frucht zur Konserve für die Welt. Hinter jeder Dose steckt also auch Kolonialgeschichte und harte Arbeit. Das schmeckt man nicht, wenn man den Toast isst. Aber man sollte es wissen, wenigstens kurz, bevor man die Kirsche isst.
+Und die Ananas selbst hat eine Geschichte, die weniger süß ist als ihr Geschmack. Sie kam aus Südamerika, wurde von den Spaniern und Portugiesen um die Welt gebracht und in Hawaii in riesigen Plantagen angebaut, von Arbeitern aus Japan, China, Korea und den Philippinen, die für wenig Geld in der Hitze schufteten, damit in Deutschland eine Scheibe Ananas auf einem Toast liegen konnte. James Dole gründete 1901 auf Hawaii die Hawaiian Pineapple Company und machte die Frucht zur Konserve für die Welt. Hinter jeder Dose steckt also auch Kolonialgeschichte und harte Arbeit. Das schmeckt man nicht, wenn man den Toast isst. Aber man sollte es wissen, wenigstens kurz, bevor man die Kirsche isst.
 
 Das gilt für viele Gerichte in diesem Buch. Hinter dem Exotischen steckt oft eine Geschichte von Menschen, die gearbeitet haben, damit andere sich weltläufig fühlen konnten. Der Toast Hawaii ist harmlos, aber er ist nicht unschuldig. Kein Essen ist das. Man kann ihn trotzdem essen. Man sollte nur nicht so tun, als wäre er vom Himmel gefallen, mit Kirsche obendrauf.
 
@@ -62,6 +62,4 @@ Und wenn die Kinder fragen, warum da eine Kirsche auf dem Toast liegt, dann erz�
 - Pizza Hawaii bestellen, wenn man sie mag, und sich nicht schämen. In Italien lässt man es bleiben, aus Respekt. In Deutschland ist es ein Klassiker, aus Kanada, mit Ananas. Alles ist wahr, alles ist gut.
 - In Hawaii: Poke essen und Spam Musubi probieren. Das ist das echte Hawaii, und es schmeckt besser als unser Toast. Aber nur ein bisschen.
 - Käseigel und Russisch Ei dazu servieren, wenn man eine Fünfziger-Jahre-Party macht. Die Gäste werden lachen und alles aufessen. So war es damals, so ist es heute.
-- Und wenn irgendwo Hawaii-Schnitzel
-
-- Und wenn irgendwo Hawaii-Schnitzel auf der Karte steht: bestellen, lächeln und an Clemens Wilmenrod denken, der uns 1955 die Welt auf einen Toast gelegt hat.
+- Und wenn irgendwo Hawaii-Schnitzel auf der Karte steht: bestellen, lächeln und an Clemens Wilmenrod denken, der uns in den fünfziger Jahren die Welt auf einen Toast gelegt hat.
