@@ -1,23 +1,27 @@
 # Kapitel 1: Mit allem und scharf?
 
-Stell dir vor, du bist in Bologna. Du sitzt in einer kleinen Trattoria, die Karte ist auf Italienisch, der Kellner lächelt, und du bestellst das, was du zu Hause schon hundertmal gegessen hast: Spaghetti Bolognese.
+Man muss sich das mal vorstellen. Man fährt nach Bologna. Nicht aus Versehen, man hat das geplant. Man sitzt in einer Trattoria, die Karte ist auf Italienisch, was man so halb versteht, und man bestellt das Sicherste, was die italienische Küche zu bieten hat. Das Gericht, das man zu Hause schon ungefähr vierhundertmal gegessen hat. Spaghetti Bolognese.
 
-Der Kellner lächelt immer noch. Aber er bringt dir Tagliatelle.
+Der Kellner guckt einen an. Nicht unfreundlich. Eher so, wie man einen Menschen anguckt, der im Baumarkt nach linksdrehenden Dübeln fragt.
 
-Denn Spaghetti Bolognese gibt es in Bologna nicht. Die berühmte Fleischsoße der Stadt kommt dort auf breite, frische Eiernudeln – Tagliatelle al ragù. Spaghetti sind getrocknete Nudeln aus dem Süden Italiens, und die schwere Soße rutscht von ihnen einfach wieder herunter. Die Kombination aus Spaghetti und Hackfleischsoße ist eine Erfindung von Auswanderern und Nachkriegsküchen, groß geworden in Großbritannien, Amerika – und bei uns in Deutschland, wo sie bis heute als das italienische Gericht schlechthin gilt.
+Spaghetti Bolognese gibt es in Bologna nämlich nicht.
 
-Und Bologna ist kein Einzelfall.
+Das muss man erst mal sacken lassen. Die Stadt, die dem Gericht den Namen gegeben hat, serviert es nicht. Die Fleischsoße, das Ragù, kommt dort auf Tagliatelle, breite frische Eiernudeln, von Hand ausgerollt, acht Millimeter breit, das ist in Bologna amtlich hinterlegt, die haben da ein Goldmaß für. Acht Millimeter. Wir Deutschen haben für alles ein Maß, aber die Bologneser haben eins für Nudeln, und ehrlich gesagt finde ich das sympathischer.
 
-Der Döner im Fladenbrot, mit Salat, Zwiebeln und Knoblauchsoße, wie wir ihn an jeder Ecke bekommen? Der Drehspieß kommt aus der Türkei, das stimmt. Aber der Döner zum Mitnehmen, in der Hand, auf dem Weg zur Arbeit – der wurde Anfang der siebziger Jahre in Berlin groß, von türkischen Gastarbeitern, die merkten: Die Deutschen haben keine Zeit für einen Teller. Sie wollen was auf die Hand.
+Spaghetti sind getrocknete Nudeln aus dem Süden. Rund, glatt, die Soße rutscht runter wie ein nasser Dackel von einer Rutsche. Das weiß in Bologna jeder. Nur wir wissen es nicht, weil wir es seit Jahrzehnten falsch machen und es dabei so oft gegessen haben, dass wir es inzwischen für eine Tradition halten. Unsere Tradition. Die wir Italien andichten.
 
-Toast Hawaii hat mit Hawaii nur die Ananas gemeinsam. Erfunden hat ihn 1955 der deutsche Fernsehkoch Clemens Wilmenrod, in einer Zeit, in der sich die Deutschen nach dem Krieg nach ein bisschen Süden, ein bisschen Exotik sehnten – notfalls auf Toastbrot, mit Kochschinken und Käse überbacken.
+Und das ist der Punkt dieses Buches. Es gibt eine ganze Speisekarte voll Gerichte, die wir für original Länderküche halten und die in Wirklichkeit für uns erfunden wurden. Für den deutschen Gaumen. Für deutsche Eile. Für deutsche Sehnsucht nach dem Süden, die man notfalls auch auf Toastbrot stillen konnte.
 
-Und das Spaghettieis, das in jeder Eisdiele so italienisch aussieht? 1969 in Mannheim erfunden.
+Der Döner zum Beispiel. Der Drehspieß kommt aus der Türkei, keine Frage, den gab es schon, da wusste in Berlin noch keiner, was ein Imbiss ist. Aber der Döner im Fladenbrot, mit Salat, Zwiebeln und Knoblauchsoße, zum Mitnehmen, in der Hand, zwischen zwei Terminen – der ist Anfang der siebziger Jahre in Berlin groß geworden. Türkische Gastarbeiter hatten gemerkt: Der Deutsche setzt sich nicht hin. Der Deutsche hat keine Zeit. Der Deutsche isst im Gehen und beschwert sich dann, dass es tropft. Also kam das Fleisch ins Brot. Heute steht der Döner an jeder Ecke, und wir halten ihn für türkisches Nationalgericht, während er in Wahrheit ein Berliner ist. Mit Migrationshintergrund, wie man heute sagt. Der Döner ist besser integriert als die meisten von uns.
 
-Dieses Buch sammelt diese Gerichte: Essen, das wir für original Länderküche halten und das in Wirklichkeit für uns Deutsche erfunden oder an unseren Geschmack angepasst wurde. Mit Sahne, wo keine hingehört. Mit Ananas, wo sie nie war. Mit Soße, wo das Original keine kennt.
+Toast Hawaii hat mit Hawaii die Ananas gemeinsam. Mehr nicht. Erfunden hat ihn 1955 ein deutscher Fernsehkoch, Clemens Wilmenrod, ein Mann, der im Fernsehen kochte, als Fernsehen noch ein Ereignis war und die Nachbarn zum Gucken kamen. Toast, Kochschinken, Ananas, Käse, ab in den Ofen, später noch eine Kirsche obendrauf, weil es sonst nicht exotisch genug war. Das war in den fünfziger Jahren der deutsche Traum vom Süden. Man konnte sich keine Reise leisten, aber man konnte sich eine Ananas aus der Dose leisten. Das muss man respektieren. Das ist Improvisation auf hohem Niveau.
 
-Das ist kein Buch zum Schimpfen. Denn das Erstaunliche ist ja: Die erfundenen Gerichte sind längst unsere eigenen geworden. Der Döner ist heute so deutsch wie die Currywurst – die übrigens auch in Berlin erfunden wurde, mit Ketchup und Currypulver.
+Und das Spaghettieis, das in jeder Eisdiele so italienisch aussieht, mit Erdbeersoße als Tomatensoße und weißer Schokolade als Parmesan? Mannheim, 1969. Nicht Rom. Nicht Neapel. Mannheim. Ein italienischer Eismacher in Deutschland, der wusste, was deutsche Kinder witzig finden. Das ist im Grunde die Geschichte dieses ganzen Buches in einer Eisschale.
 
-Aber es lohnt sich, hinzuschauen. Erstens, weil die Geschichten dahinter gut sind. Und zweitens, weil man im Urlaub dann das Richtige bestellt.
+Ich will hier nichts schlechtmachen. Das wäre auch albern, ich esse das alles selber, und zwar gern. Der Döner ist großartig. Spaghetti Bolognese ist großartig, auch wenn Bologna das anders sieht. Es geht nicht darum, dass wir alles falsch machen. Es geht darum, dass wir uns Geschichten erzählen, die nicht stimmen, und dass die wahren Geschichten meistens besser sind.
 
-Tagliatelle al ragù zum Beispiel. Probier's aus. Der Kellner in Bologna wird sich freuen.
+Denn hinter jedem dieser Gerichte steckt jemand, der sich was überlegt hat. Ein Gastarbeiter in Berlin. Ein Fernsehkoch mit einer Dose Ananas. Ein Eismacher in Mannheim. Menschen, die wussten, was die Deutschen mögen: Sahne, wo keine hingehört. Ananas, wo sie nie war. Soße, wo das Original keine kennt. Und alles bitte reichlich, weil wir für unser Geld auch was sehen wollen auf dem Teller.
+
+Also schauen wir uns das an, Gericht für Gericht. Was wir denken, woher es kommt. Woher es wirklich kommt. Und was man im angeblichen Heimatland stattdessen isst, falls man mal da ist und sich nicht blamieren will.
+
+Fangen wir in Bologna an. Bestellen Sie Tagliatelle al ragù. Der Kellner wird sich freuen. Und Sie auch, versprochen.
