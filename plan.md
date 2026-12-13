@@ -1,0 +1,69 @@
+# Plan für das ganze Buch
+
+## Das Buch in einem Satz
+
+„Das gibt's da gar nicht!“ erzählt trocken-witzig, welche Gerichte wir Deutschen für original Länderküche halten, obwohl sie für uns erfunden oder an unseren Geschmack angepasst wurden – wer sie erfunden hat, wie sie entstanden sind und welche Psychologie dahintersteckt.
+
+## Ziel und Form
+
+- Zielgruppe: Alle, die gern essen, gern reisen und gern lachen; auch als Geschenkbuch
+- Ton: trocken witzig wie Torsten Sträter, aufklärend, nie belehrend
+- Umfang: etwa 180 bis 220 Seiten, 12 Kapitel plus Einleitung und Schluss
+- Jedes Kapitel: Mythos, Entstehung und Erfinder, das Original, Psychologie dahinter, eine persönliche Geschichte von Sonja
+- Optional pro Kapitel: ein Rezept-Paar, deutsche Version gegen Original
+- Noch zu entscheiden: Rezepte ja oder nein, endgültiger Titel, privat oder öffentlich schreiben
+
+## Kapitelplan
+
+1. Einleitung: Mit allem und scharf? – fertig als Entwurf
+2. Italien, das es so nicht gibt – Spaghetti Bolognese, Carbonara, Pizza Hawaii, Cappuccino – fertig als Entwurf
+3. Der Döner ist ein Berliner – Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter, Psychologie des Essens auf die Hand
+4. Griechenland auf dem Teller – Gyrosteller mit Pommes, Tsatsiki, Ouzo aufs Haus, Psychologie von Preis und Sättigung
+5. Toast Hawaii und die Ananas-Jahre – Clemens Wilmenrod 1955, Fernsehkoch und Nachkriegssehnsucht, Hawaiischnitzel
+6. Spaghettieis – Mannheim 1969, der italienische Eismacher und die deutschen Kinder
+7. Chinesisch beim Imbiss – Glückskeks aus Amerika, Chop Suey, gebratene Nudeln, Psychologie des Fremden, das nicht zu fremd sein darf
+8. Currywurst – Herta Heuwer, Berlin 1949, Ketchup und Currypulver der Besatzungssoldaten
+9. Indien für Briten, Japan für Amerikaner – Chicken Tikka Masala aus Glasgow, California Roll aus Los Angeles, als Blick über den deutschen Tellerrand
+10. Tex-Mex und der Rest – Burrito, Nachos, was Mexiko davon hält
+11. Die DDR-Küche der Erfindungen – Jägerschnitzel aus Jagdwurst, Soljanka, Grilletta, Erfindungen aus Mangel
+12. Schluss: Und trotzdem lecker – Warum die erfundenen Gerichte längst unsere eigene Küche sind
+
+## Arbeitsphasen
+
+### Phase 1: Gerüst (läuft)
+- [x] Repository und Struktur angelegt
+- [x] Titel als Arbeitstitel, Konzept und Ton festgelegt
+- [x] Einleitung und Italien-Kapitel als Entwurf
+- [ ] Entscheidung: Rezepte ja oder nein
+- [ ] Entscheidung: Repository privat stellen oder öffentlich weiterschreiben
+
+### Phase 2: Sonjas Geschichten sammeln
+- [ ] Sonja erzählt per Sprachnachricht: Gerichte aus der Kindheit, falsche Bestellungen im Urlaub, Lieblingsimbiss, Familiengerichte
+- [ ] Fluffy schreibt die Geschichten in den Buchton um und verteilt sie auf die Kapitel
+- [ ] Pro Kapitel mindestens eine persönliche Szene
+
+### Phase 3: Kapitel schreiben
+- [ ] Kapitel 3 bis 12, jedes mit Recherche zu Entstehung und Erfinder
+- [ ] Quellen pro Kapitel in den Notizen festhalten
+- [ ] Psychologie-Teil in jedem Kapitel
+- [ ] Tempo: ein Kapitel pro Woche ist realistisch, schneller geht auch
+
+### Phase 4: Überarbeiten
+- [ ] Faktencheck aller Behauptungen, umstrittene Erfinder ehrlich als umstritten kennzeichnen
+- [ ] Ton durchgehend prüfen, Wiederholungen streichen
+- [ ] Testleser: zwei, drei Menschen, die ehrlich sagen, wo es langweilig wird
+- [ ] Lektorat, notfalls professionell
+
+### Phase 5: Fertig machen
+- [ ] Endgültiger Titel und Untertitel
+- [ ] Cover entwerfen
+- [ ] Satz als Buch und E-Book, ISBN falls Selbstverlag
+- [ ] Entscheidung: Verlag anschreiben, Selbstverlag oder erst E-Book
+- [ ] Klappentext und Autorinnenvorstellung
+
+## Regeln für die Zusammenarbeit
+
+- Sonja gibt Thema, Geschichten und Entscheidungen vor
+- Fluffy recherchiert, schreibt Entwürfe und pflegt das Repository
+- Nichts wird veröffentlicht oder an einen Verlag geschickt ohne Sonjas ausdrückliches Ja
+- Jede Behauptung über Erfinder und Daten wird geprüft, bevor sie ins Buch kommt
