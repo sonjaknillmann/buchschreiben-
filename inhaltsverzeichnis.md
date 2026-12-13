@@ -25,8 +25,8 @@ Gyrosteller mit Pommes, Tsatsiki und Ouzo aufs Haus
 **Kapitel 5: Toast Hawaii und die Ananas-Jahre**
 Clemens Wilmenrod, Fernsehkoch und deutsche Nachkriegssehnsucht
 
-**Kapitel 6: Spaghettieis**
-Mannheim 1969 und die deutschen Kinder
+**Kapitel 6: Eis, das es nur bei uns gibt**
+Spaghettieis aus Mannheim, Fürst-Pückler-Eis, Schwedeneisbecher und Softeis
 
 **Kapitel 7: Chinesisch beim Imbiss**
 Glückskeks aus Amerika, Chop Suey und gebratene Nudeln
@@ -43,7 +43,13 @@ Burrito, Nachos und was Mexiko davon hält
 **Kapitel 11: Erfindungen aus Mangel**
 Jägerschnitzel aus Jagdwurst, Soljanka und Grilletta aus der DDR
 
-**Kapitel 12: Und trotzdem lecker**
+**Kapitel 12: Prost, Deutschland**
+Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss und Hugo
+
+**Kapitel 13: Dr. Oetker und die Tütchenküche**
+Backin, Puddingpulver und die erste Tiefkühlpizza: Wie ein Apotheker aus Bielefeld die deutsche Küche standardisierte
+
+**Kapitel 14: Und trotzdem lecker**
 Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 **Anhang**

@@ -30,3 +30,29 @@ Gerichte und Fragen zum Recherchieren:
 - **Preis und Sättigung:** Viel auf dem Teller fürs Geld (Gyrosteller mit Pommes)
 - **Exotik aus der Dose:** Ananas als bezahlbares Fernweh der Nachkriegszeit
 - **Identität:** Die erfundenen Gerichte sind längst unsere eigenen geworden – Kritik daran fühlt sich an wie Kritik an der eigenen Kindheit
+
+## Eis
+
+- Spaghettieis: Mannheim 1969
+- Fürst-Pückler-Eis: Rezept 1839 vom Hofkoch Louis Ferdinand Jungius, benannt nach Fürst Pückler-Muskau; drei Schichten Vanille, Erdbeer, Schokolade
+- Schwedeneisbecher: DDR-Kreation, Vanilleeis mit Apfelmus, Eierlikör, Schlagsahne – mit Schweden hat das wenig zu tun
+- Softeis: 1934 in den USA erfunden, in der DDR Kult
+- Capri, Nogger, Brauner Bär: Kindheitseis der siebziger und achtziger Jahre
+
+## Getränke
+
+- Spezi: Brauhaus Riegele, Augsburg; Marke 1956, Cola-Misch 1965; Psychologie: Cola war zu fremd, also mit Orangenlimo gezähmt
+- Radler: 1922 Kugler-Alm bei München, Wirt Franz Xaver Kugler ging das Bier aus, also mit Zitronenlimo gestreckt
+- Berliner Weiße mit Schuss: Waldmeister oder Himbeer, der Sirup macht das saure Bier trinkbar
+- Hugo: Holunderblüte, Prosecco, Minze – aus Südtirol, in Deutschland zum Sommergetränk geworden
+- Aperol Spritz: Italienisch, aber in Deutschland oft süßer und größer als in Venedig
+- Fassbrause, Afri-Cola, Club-Mate: deutsche Limonadenkultur
+
+## Dr. Oetker
+
+- August Oetker, Apotheker in Bielefeld, Firma 1891
+- Backin 1893: ein Tütchen genau für 500 Gramm Mehl, gelingsicher für jede Hausfrau
+- Vanillin-Zucker, Puddingpulver, Einmachhilfe, Gustin 1898
+- 1970 erste Tiefkühlpizza in deutschen Supermärkten, 1971 Backmischungen
+- Psychologie: Sicherheit und Standardisierung, Kochen ohne Angst vor dem Scheitern, die Marke als Vertrauensperson
+- Frage: Wie viel deutsche Küche ist eigentlich Tütchenküche?

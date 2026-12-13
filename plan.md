@@ -8,7 +8,7 @@
 
 - Zielgruppe: Alle, die gern essen, gern reisen und gern lachen; auch als Geschenkbuch
 - Ton: trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu, aufklärend, nie belehrend, ausdrücklich nicht wie Oliver Pocher
-- Umfang: etwa 180 bis 220 Seiten, 12 Kapitel plus Einleitung und Schluss
+- Umfang: etwa 200 bis 240 Seiten, 14 Kapitel plus Vorwort und Schluss
 - Jedes Kapitel: Mythos, Entstehung und Erfinder, das Original, Psychologie dahinter, eine persönliche Geschichte von Sonja und Restaurant-Tipps (wo das Original am besten schmeckt, was man bestellt und was man lässt)
 - Optional pro Kapitel: ein Rezept-Paar, deutsche Version gegen Original
 - Noch zu entscheiden: Rezepte ja oder nein, endgültiger Titel, privat oder öffentlich schreiben
@@ -20,13 +20,15 @@
 3. Der Döner ist ein Berliner – Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter, Psychologie des Essens auf die Hand
 4. Griechenland auf dem Teller – Gyrosteller mit Pommes, Tsatsiki, Ouzo aufs Haus, Psychologie von Preis und Sättigung
 5. Toast Hawaii und die Ananas-Jahre – Clemens Wilmenrod 1955, Fernsehkoch und Nachkriegssehnsucht, Hawaiischnitzel
-6. Spaghettieis – Mannheim 1969, der italienische Eismacher und die deutschen Kinder
+6. Eis, das es nur bei uns gibt – Spaghettieis Mannheim 1969, Fürst-Pückler-Eis, Schwedeneisbecher, Softeis
 7. Chinesisch beim Imbiss – Glückskeks aus Amerika, Chop Suey, gebratene Nudeln, Psychologie des Fremden, das nicht zu fremd sein darf
 8. Currywurst – Herta Heuwer, Berlin 1949, Ketchup und Currypulver der Besatzungssoldaten
 9. Indien für Briten, Japan für Amerikaner – Chicken Tikka Masala aus Glasgow, California Roll aus Los Angeles, als Blick über den deutschen Tellerrand
 10. Tex-Mex und der Rest – Burrito, Nachos, was Mexiko davon hält
 11. Die DDR-Küche der Erfindungen – Jägerschnitzel aus Jagdwurst, Soljanka, Grilletta, Erfindungen aus Mangel
-12. Schluss: Und trotzdem lecker – Warum die erfundenen Gerichte längst unsere eigene Küche sind
+12. Prost, Deutschland – Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss, Hugo
+13. Dr. Oetker und die Tütchenküche – Backin 1893, Puddingpulver, erste Tiefkühlpizza 1970, Psychologie der gelingsicheren Küche
+14. Schluss: Und trotzdem lecker – Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 ## Arbeitsphasen
 
@@ -43,7 +45,7 @@
 - [ ] Pro Kapitel mindestens eine persönliche Szene
 
 ### Phase 3: Kapitel schreiben
-- [ ] Kapitel 3 bis 12, jedes mit Recherche zu Entstehung und Erfinder
+- [ ] Kapitel 3 bis 14, jedes mit Recherche zu Entstehung und Erfinder
 - [ ] Quellen pro Kapitel in den Notizen festhalten
 - [ ] Psychologie-Teil in jedem Kapitel
 - [ ] Tempo: ein Kapitel pro Woche ist realistisch, schneller geht auch
