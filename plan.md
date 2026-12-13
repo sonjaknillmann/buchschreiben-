@@ -90,3 +90,9 @@
 - Themenkapitel (Toast Hawaii, Eis, Currywurst, DDR, Getränke, Dr. Oetker): 8 bis 10 Seiten
 - Schluss: 5 Seiten, Anhang mit Restauranttipps und Quellen: 10 Seiten
 - Gesamt: etwa 280 bis 320 Seiten
+
+## Arbeitsweise
+
+- Geschrieben wird in GitHub (Repository buchschreiben-), dort liegen alle Kapitel, Notizen und der Plan
+- Übertragen wird danach zu Canva: Buchcover, Präsentation, Social-Media-Posts und später das Layout
+- Nichts wird veröffentlicht ohne Sonjas ausdrückliches Ja
