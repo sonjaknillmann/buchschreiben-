@@ -81,3 +81,13 @@
 - Fluffy recherchiert, schreibt Entwürfe und pflegt das Repository
 - Nichts wird veröffentlicht oder an einen Verlag geschickt ohne Sonjas ausdrückliches Ja
 - Jede Behauptung über Erfinder und Daten wird geprüft, bevor sie ins Buch kommt
+
+## Seiten pro Kapitel
+
+- Einleitung: 5 Seiten
+- Große Kapitel (Italien, Frankreich, Döner, Balkan, Mexiko): 14 bis 16 Seiten
+- Mittlere Kapitel (Spanien, Niederlande, Griechenland, Österreich/Schweiz, Großbritannien/Irland, China, Indien/Japan): 10 bis 12 Seiten
+- Kleine und gruppierte Kapitel (Osten, Skandinavien, Portugal, Ungarn/Tschechien, Belgien, Rest von Europa): 8 bis 10 Seiten
+- Themenkapitel (Toast Hawaii, Eis, Currywurst, DDR, Getränke, Dr. Oetker): 8 bis 10 Seiten
+- Schluss: 5 Seiten, Anhang mit Restauranttipps und Quellen: 10 Seiten
+- Gesamt: etwa 280 bis 320 Seiten
