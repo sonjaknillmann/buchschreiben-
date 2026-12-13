@@ -25,40 +25,46 @@ Paella ohne Meeresfrüchte, Tapas, Aioli und was der Ballermann aus der spanisch
 **Kapitel 5: Niederlande, frittiert und mit Soße**
 Frikandel, Kroket, Bitterballen, Pommes Oorlog, Vla und die Rijsttafel aus der Kolonialzeit
 
-**Kapitel 6: Der Döner ist ein Berliner**
+**Kapitel 6: Osten auf dem Teller**
+Russland und Polen: Soljanka aus der DDR-Kantine, Borschtsch aus der Ukraine, Piroggen, Bigos und Russischer Zupfkuchen aus Deutschland
+
+**Kapitel 7: Skandinavien, hyggelig und erfunden**
+Norwegen, Schweden und Dänemark: Köttbullar, Smørrebrød, Wienerbrød und das IKEA-Gefühl
+
+**Kapitel 8: Der Döner ist ein Berliner**
 Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter
 
-**Kapitel 7: Griechenland auf dem Teller**
+**Kapitel 9: Griechenland auf dem Teller**
 Gyrosteller mit Pommes, Tsatsiki und Ouzo aufs Haus
 
-**Kapitel 8: Toast Hawaii und die Ananas-Jahre**
+**Kapitel 10: Toast Hawaii und die Ananas-Jahre**
 Clemens Wilmenrod, Fernsehkoch und deutsche Nachkriegssehnsucht
 
-**Kapitel 9: Eis, das es nur bei uns gibt**
+**Kapitel 11: Eis, das es nur bei uns gibt**
 Spaghettieis aus Mannheim, Fürst-Pückler-Eis, Schwedeneisbecher und Softeis
 
-**Kapitel 10: Chinesisch beim Imbiss**
+**Kapitel 12: Chinesisch beim Imbiss**
 Glückskeks aus Amerika, Chop Suey und gebratene Nudeln
 
-**Kapitel 11: Currywurst**
+**Kapitel 13: Currywurst**
 Herta Heuwer, Berlin 1949, Ketchup und Currypulver
 
-**Kapitel 12: Indien für Briten, Japan für Amerikaner**
+**Kapitel 14: Indien für Briten, Japan für Amerikaner**
 Chicken Tikka Masala aus Glasgow und California Roll aus Los Angeles
 
-**Kapitel 13: Tex-Mex und der Rest**
+**Kapitel 15: Tex-Mex und der Rest**
 Burrito, Nachos und was Mexiko davon hält
 
-**Kapitel 14: Erfindungen aus Mangel**
+**Kapitel 16: Erfindungen aus Mangel**
 Jägerschnitzel aus Jagdwurst, Soljanka und Grilletta aus der DDR
 
-**Kapitel 15: Prost, Deutschland**
+**Kapitel 17: Prost, Deutschland**
 Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss und Hugo
 
-**Kapitel 16: Dr. Oetker und die Tütchenküche**
+**Kapitel 18: Dr. Oetker und die Tütchenküche**
 Backin, Puddingpulver und die erste Tiefkühlpizza: Wie ein Apotheker aus Bielefeld die deutsche Küche standardisierte
 
-**Kapitel 17: Und trotzdem lecker**
+**Kapitel 19: Und trotzdem lecker**
 Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 **Anhang**

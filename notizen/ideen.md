@@ -84,3 +84,23 @@ Gerichte und Fragen zum Recherchieren:
 - Hagelslag: Schokostreusel aufs Butterbrot, Frühstück für Kinder und Erwachsene
 - Rijsttafel: niederländische Kolonialerfindung aus indonesischen Gerichten, bis zu 40 Schälchen, um Gäste zu beeindrucken
 - Psychologie: Snackwand, Automatenessen, Pragmatismus, alles frittiert und mit Soße, dazu koloniale Sehnsucht
+
+## Russland und Polen
+
+- Soljanka: russische Suppe, in der DDR zur Kantinenversion mit Wurstresten und Letscho umgebaut
+- Borschtsch: ukrainisch, nicht russisch, UNESCO-Kulturerbe der Ukraine
+- Piroggen/Pierogi: polnisch, bei uns oft als russische Teigtaschen verkauft
+- Bigos: polnischer Krauteintopf, Jägeressen
+- Russischer Zupfkuchen: deutscher Kuchen mit russischem Namen
+- Schaschlik: kaukasisch, in der DDR und auf deutschen Grillfesten zu Hause
+- Psychologie: Osten als Sehnsucht und Klischee, deftige Küche, Wodka und Melancholie
+
+## Norwegen, Schweden, Dänemark
+
+- Köttbullar: schwedische Regierung sagte 2018, Rezept von Karl XII. aus dem Osmanischen Reich, Historiker nennen das einen modernen Mythos
+- Smørrebrød: dänische Butterbrote als Kunstform
+- Wienerbrød: dänisches Plundergebäck, heißt in Dänemark Wiener Brot, bei uns Dänischer Plunder
+- Hotdog: in Dänemark mit Röstzwiebeln, Gurken und Remoulade
+- Kanelbullar und Fika: Zimtschnecken und Kaffeepause als Lebensgefühl
+- Gravlax, Surströmming, Julbord
+- Psychologie: Hygge, Lagom und IKEA, Skandinavien als deutsches Wohlfühlklischee
