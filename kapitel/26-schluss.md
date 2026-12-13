@@ -18,6 +18,18 @@ Also: Bestellen Sie mit allem und scharf, wenn Ihnen danach ist. Essen Sie Carbo
 
 Es gibt es da gar nicht, das alles. Und trotzdem ist es lecker. Das ist kein Widerspruch. Das ist unser Leben, auf einem Teller, mit allem und scharf.
 
+
+Vielleicht fragen Sie sich jetzt, was Sie mit all diesem Wissen anfangen sollen. Die Antwort ist einfach: nichts Großes. Sie müssen nicht ab morgen anders essen. Sie müssen nur beim nächsten Mal, wenn jemand sagt: „Das ist aber nicht original“, lächeln und wissen, dass fast nichts original ist und fast alles eine Geschichte hat. Original ist ein Wort für Museen. Essen ist ein Wort für Menschen, und Menschen wandern, improvisieren, passen an und kochen weiter.
+
+Und wenn Sie das nächste Mal in einem Restaurant sitzen, in Köln oder in Bologna, in Sarajevo oder in Amsterdam, dann schauen Sie sich um. Wer isst hier noch? Was bestellen die Leute, die hier wohnen? Und dann bestellen Sie das. Nicht das, was Sie kennen. Das, was hier richtig ist. Das ist die ganze Kunst. Sie ist nicht schwer. Sie verlangt nur, dass man einmal nicht das Übliche nimmt.
+
+Ich habe dieses Buch geschrieben, weil ich gemerkt habe, dass hinter jedem Gericht, das ich für selbstverständlich hielt, eine Geschichte steckt, die größer ist als das Gericht. Der Döner ist eine Geschichte über Gastarbeiter und Berlin. Die Carbonara ist eine Geschichte über Nachkrieg und Sahne. Die Pommes sind eine Geschichte über Belgien, das wir durchfahren und unterschätzen. Und das Pastel de Nata ist eine Geschichte über Mönche, Eigelb und Geduld. Wer diese Geschichten kennt, isst nicht weniger gern. Er isst bewusster. Und er lacht öfter, weil er weiß, wie viel Zufall auf seinem Teller liegt.
+
+Also danke, dass Sie mitgegessen haben. Von Kapitel eins, mit allem und scharf, bis hierher. Es war mir ein Vergnügen, und ich hoffe, Sie haben jetzt Hunger. Das wäre das beste Kompliment für dieses Buch.
+
+
+Und noch etwas, ganz persönlich: Ich bin keine Köchin und keine Historikerin. Ich bin eine Frau aus Köln, Jahrgang 1977, die gern isst und irgendwann wissen wollte, warum auf ihrem Teller liegt, was darauf liegt. Manche Geschichten in diesem Buch sind so passiert, andere hätten so passieren können. Aber die Gerichte, die Erfinder, die Daten und die Umwege, die sind echt, so gut ich sie prüfen konnte. Der Rest ist Hunger und Humor, und beides gehört dazu.
+
 ## Die wichtigsten Regeln aus diesem Buch
 
 - In Bologna Tagliatelle al ragù, zu Hause Spaghetti Bolognese. Beides ohne schlechtes Gewissen.
@@ -28,5 +40,7 @@ Es gibt es da gar nicht, das alles. Und trotzdem ist es lecker. Das ist kein Wid
 - Borschtsch ist ukrainisch. Soljanka ist DDR. Zupfkuchen ist deutsch.
 - Pommes in Belgien mit Mayo, nie mit Ketchup.
 - Und überall: Wo die Einheimischen essen, da isst man gut. Das ist die älteste Restaurantkritik der Welt.
+
+Und wenn Sie jetzt das Buch zuklappen und in die Küche gehen oder zum Imbiss um die Ecke, dann haben Sie alles richtig gemacht. Bücher über Essen sollten Hunger machen, nicht satt. Dieses hier hoffentlich auch.
 
 Guten Appetit. Mit allem und scharf.

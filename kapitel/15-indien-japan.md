@@ -34,9 +34,32 @@ Das ist dieselbe Psychologie wie beim Döner, bei der Carbonara mit Sahne, bei E
 
 Und wir Deutschen, die wir diese Gerichte importieren, sollten uns nicht schämen. Wir sollten nur wissen, dass wir London und Los Angeles essen, wenn wir glauben, Delhi und Tokio zu essen. Das ist immer noch eine Reise. Nur eine andere.
 
+
+## Und was wir daraus gemacht haben
+
+Die Geschichte endet aber nicht in Glasgow und Los Angeles. Sie geht weiter, bei uns. Denn wir Deutschen haben Chicken Tikka Masala und California Roll nicht nur importiert, wir haben sie weiter verändert, nach unserem Geschmack, mit unserer Handschrift. Beim Inder um die Ecke heißt das Gericht oft „Chicken Tikka Masala, mild“, und mild heißt bei uns: Man schmeckt, dass Gewürze in der Nähe waren. Dazu gibt es Reis, Naan-Brot mit Knoblauch und einen Salat mit Joghurtdressing, den in Indien niemand bestellen würde, der aber bei uns zu jedem indischen Essen gehört wie die Serviette. Und zum Nachtisch gibt es manchmal gebackene Banane mit Honig, die in Indien ungefähr so heimisch ist wie ein Schneemann in Delhi. Wir haben aus der britischen Anpassung eine deutsche gemacht. Anpassung der Anpassung, dritte Generation. Das Gericht hat inzwischen mehr Pässe als mancher Diplomat.
+
+Beim Sushi ist es ähnlich. Die California Roll war der Anfang, dann kamen Rollen mit Frischkäse, mit Mayonnaise, mit frittierten Zwiebeln oben drauf, Rollen, die in Japan niemand erkennen würde und die bei uns „Sushi“ heißen, weil Reis dabei ist. Es gibt Sushi-Läden in deutschen Einkaufszentren, in denen das Sushi auf einem Förderband an einem vorbeifährt und man nimmt, was einem gefällt, wie bei einer Tombola. Ein japanischer Sushi-Meister, der sein Leben lang Reis poliert hat, würde sich das anschauen und sehr höflich nichts sagen. Höflichkeit ist in Japan eine Kunstform. Bei uns ist das Förderband eine.
+
+Und dann die Sojasauce. Wir Deutschen tauchen unser Sushi in Sojasauce, bis es schwimmt, wir mischen Wasabi hinein, bis es eine grüne Suppe ist, und wir essen den eingelegten Ingwer wie einen Salat. In Japan tupft man die Fischseite kurz in die Sauce, Wasabi gehört an den Fisch, nicht in die Schale, und Ingwer isst man zwischen den Stücken, um den Geschmack zu neutralisieren. Wir machen alles anders, und es schmeckt uns trotzdem. Das ist unser Talent: Wir nehmen eine fremde Esskultur, verstehen sie halb und lieben sie ganz.
+
+Dazu kommt die Frage der Stäbchen. Es gibt Deutsche, die mit Stäbchen essen wie in Tokio geboren, und es gibt Deutsche, die nach drei Versuchen zur Gabel greifen und so tun, als wäre das eine bewusste Entscheidung. Beides ist in Ordnung. Nur die Stäbchen senkrecht in den Reis zu stecken, das sollte man lassen. Das ist in Japan ein Beerdigungsritual. Man möchte beim Mittagessen keine Beerdigung andeuten, auch nicht aus Versehen.
+
+Und Indien? Wer einmal in Indien gegessen hat, weiß, dass „indisch“ ungefähr so präzise ist wie „europäisch“. Im Norden gibt es Brot und cremige Saucen, im Süden Reis, Kokos und Schärfe, die einem die Tränen in die Augen treibt und den Respekt ins Herz. Ein Thali, eine Platte mit vielen kleinen Schälchen, ist eine Mahlzeit und ein Kunstwerk. Dagegen ist unser Chicken Tikka Masala ein freundlicher Gruß aus Glasgow. Man darf beides mögen. Man sollte nur wissen, wen man grüßt.
+
+Die Briten übrigens haben aus ihrer indischen Küche eine eigene Tradition gemacht, mit eigenen Regeln. Freitagabend ist Curry-Abend, mit Bier dazu, und die Schärfeskala geht von mild bis „Vindaloo“, was übersetzt ungefähr heißt: Morgen wirst du an mich denken. Das ist britische Lebensart, erfunden von Einwanderern, geliebt von Einheimischen. Wenn das keine gelungene Integration ist, dann weiß ich nicht, was eine ist. Der Döner in Berlin, das Tikka Masala in Glasgow, die California Roll in Los Angeles: Überall dieselbe Geschichte. Menschen kommen an, kochen, passen sich an, und am Ende gehört das Gericht allen. Das ist die schönste Form von Einwanderung. Sie schmeckt.
+
 ## Meine Geschichte
 
 Ich habe einmal in London Chicken Tikka Masala gegessen und dem Kellner erklärt, das sei ja ein indisches Nationalgericht. Er lächelte und sagte: „Es ist unser Nationalgericht. Britisch.“ Ich schaute auf meinen Teller, cremige Sauce, zartes Hähnchen, und dachte: Natürlich. Die Briten haben Indien kolonisiert und dann die Küche so verändert, dass sie zu ihnen passt, und jetzt ist es ihres. Das ist Geschichte, die man essen kann. Später, in Köln, habe ich eine California Roll bestellt und mich sehr japanisch gefühlt, bis mir jemand sagte, die komme aus Los Angeles. Seitdem esse ich beides mit Respekt. Nicht vor Indien und Japan. Vor den Köchen in Glasgow und Los Angeles, die wussten, was ihre Gäste wollten, bevor die Gäste es wussten.
+
+
+Und wir sollten ehrlich sein: Ohne diese Anpassungen hätten viele von uns nie indisch oder japanisch gegessen. Die California Roll hat Millionen Menschen an Sushi herangeführt, die rohen Fisch nie angerührt hätten. Das Chicken Tikka Masala hat Großbritannien das Curry beigebracht, und von dort kam es zu uns. Anpassung ist kein Verrat, sie ist eine Tür. Man geht hindurch, und irgendwann steht man in Tokio vor echtem Sushi oder in Delhi vor einem Thali und merkt, wie weit man gekommen ist, von der Avocado-Rolle aus Köln.
+
+Das ist die Geschichte dieses ganzen Buches, nur eben mit anderen Ländern. Menschen kommen an, sie kochen, sie passen sich an, und das Essen verändert sich und verändert die Menschen, die es essen. Am Ende weiß niemand mehr genau, wem es gehört, und das ist gut so. Essen, das allen gehört, ist das beste Essen. Man muss nur wissen, dass Glasgow und Los Angeles auch auf der Karte stehen, zwischen Delhi und Tokio und Köln.
+
+
+Und wer das nächste Mal Chicken Tikka Masala bestellt, darf ruhig an Glasgow denken und lächeln. Es ist ein britisches Gericht mit indischen Wurzeln und deutscher Sahne obendrauf, wenn man Pech hat. Drei Länder in einem Teller. Das ist Europa, wie es isst.
 
 ## Restauranttipps zu diesem Kapitel
 

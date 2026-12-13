@@ -40,9 +40,25 @@ Das Essen trägt diese Projektion. Wiener Schnitzel steht für eine Eleganz, die
 
 Vielleicht ist das die ehrlichste Form der Nachbarschaft. Man nimmt sich das Beste vom Nachbarn, macht es zu seinem eigenen und gibt es nicht zurück. Die Österreicher und Schweizer wissen das. Sie verkaufen es uns ja. Mit einem Lächeln und einer Rechnung, die sich gewaschen hat.
 
+
+## Die Nachbarn und ihre Eigenheiten
+
+Man muss unsere Nachbarn einmal am Tisch erlebt haben, um sie zu verstehen. In Wien sitzt man im Kaffeehaus, bestellt einen Melange und ein Glas Wasser dazu, das selbstverständlich kommt, und man darf stundenlang sitzen, Zeitung lesen, nichts bestellen und wird nicht gedrängt. Das Wiener Kaffeehaus ist kein Café, es ist ein Wohnzimmer mit Kellner. In Deutschland würde man nach zwanzig Minuten gefragt, ob es noch etwas sein darf, und man versteht die Frage. In Wien versteht man sie auch, aber sie kommt nicht. Das ist Lebensart, und sie schmeckt nach Kaffee und Ruhe.
+
+Dazu die Mehlspeisen, die Österreich zur Kunst erhoben hat: Kaiserschmarrn, zerrissener Pfannkuchen mit Zwetschgenröster, Palatschinken, dünn wie Seide, Apfelstrudel, dessen Teig so dünn sein muss, dass man eine Zeitung hindurch lesen kann, sagen die Wiener, und sie meinen es ernst. Ein Land, das seine Mehlspeisen so ernst nimmt, hat verstanden, dass Nachtisch kein Anhängsel ist, sondern ein eigener Gang mit eigener Würde. Wir Deutschen essen Kuchen um halb vier und nennen es Kaffeezeit. Die Österreicher essen Mehlspeisen immer und nennen es Kultur. Beides ist richtig, aber ihres klingt besser.
+
+Und die Schweiz mit ihrem Käse, der nicht nur Fondue und Raclette ist. Es gibt Gruyère, Emmentaler mit den Löchern, die wir für ein Qualitätsmerkmal halten und die in Wahrheit Bakterien sind, Appenzeller, der würzig ist und nach Kräutern schmeckt, deren Rezept geheim ist wie ein Staatsgeheimnis. Die Schweizer nehmen Käse ernst, wie die Österreicher Mehlspeisen und wir das Brot. Jedes Land hat seine Religion, und sie wird gegessen.
+
+Dazu die Schweizer Schokolade, die wir für die beste der Welt halten, und die Rösti, die wir als Tiefkühlprodukt kennen und die frisch eine Offenbarung ist. Und das Birchermüesli, erfunden um 1900 vom Arzt Maximilian Bircher-Benner in Zürich, als gesundes Abendessen für seine Patienten, aus Haferflocken, Apfel und Nüssen. Heute essen wir Müsli zum Frühstück und glauben, es sei schon immer so gewesen. Es war eine Erfindung eines Arztes, der seine Patienten gesund machen wollte. Wie Dr. Oetker, nur mit Haferflocken statt Tütchen. Die Schweiz hat ihren Doktor auch, er heißt nur Bircher.
+
+Und dann die Sprache, die uns trennt, obwohl sie dieselbe ist. Erdäpfel statt Kartoffeln, Paradeiser statt Tomaten, Marillen statt Aprikosen, Obers statt Sahne. Wer in Wien Obers bestellt, bekommt Sahne, wer in Köln Obers sagt, bekommt einen Blick. Das ist die Schönheit der Nachbarschaft: Man versteht sich fast, und das Fast ist der Spaß. Unsere Nachbarn kochen besser, als wir es ihnen zutrauen, sie sind entspannter, als wir es gern wären, und sie verkaufen uns ihre Gerichte mit einem Lächeln und einer Rechnung, die sich gewaschen hat. Man muss sie einfach mögen. Man hat keine Wahl. Sie wohnen nebenan und es riecht zu gut.
+
 ## Meine Geschichte
 
 Ich war einmal in Wien und habe ein Schnitzel bestellt, mit Pommes, weil ich es nicht besser wusste. Der Kellner schaute mich an, freundlich, und sagte: „Erdäpfelsalat, gnädige Frau. Pommes gibt es beim McDonald's.“ Ich nahm den Erdäpfelsalat. Er war gut. Er war sogar sehr gut. Und ich habe gelernt, dass man in Wien nicht bestellt, was man will, sondern was sich gehört. Das ist keine Arroganz. Das ist Erziehung. Ich bin Kölnerin, ich lasse mich ungern erziehen, aber für ein gutes Schnitzel mache ich eine Ausnahme.
+
+
+Und wenn wir ehrlich sind: Wir Deutschen fahren nicht nur wegen der Berge nach Österreich und in die Schweiz. Wir fahren wegen des Essens und tun so, als wären es die Berge. Das Schnitzel in Wien, das Fondue im Winter, die Sachertorte mit Schlagobers, die Rösti mit Ei. Wir kommen zurück und erzählen von der Landschaft, aber wir meinen den Teller. Das ist in Ordnung. Unsere Nachbarn wissen es. Sie haben die Rechnung schon geschrieben, bevor wir den Mund aufmachen, und sie lächeln dabei, weil sie wissen, dass wir wiederkommen. Wegen der Berge, natürlich. Nur wegen der Berge.
 
 ## Restauranttipps zu diesem Kapitel
 

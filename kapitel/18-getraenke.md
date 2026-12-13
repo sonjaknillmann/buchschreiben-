@@ -34,9 +34,28 @@ Dazu kommt die Sehnsucht nach dem Süden, die wir in Gläser füllen. Aperol Spr
 
 Und dann ist da die Kindheit. Spezi ist kein Getränk, Spezi ist ein Nachmittag bei der Oma, ein Freibad, ein Geburtstag, an dem man so viel trinken durfte, wie man wollte. Wer als Erwachsener Spezi bestellt, bestellt ein Stück Kindheit mit Kohlensäure. Das ist erlaubt. Das ist sogar gesund, seelisch jedenfalls.
 
+
+## Die Getränke und ihre Landkarte
+
+Man kann Deutschland an seinen Getränken ablesen wie an einer Landkarte. In Köln trinkt man Kölsch, aus dem schmalen Glas, das der Köbes bringt, ohne zu fragen, und man legt den Bierdeckel aufs Glas, wenn man genug hat, sonst kommt das nächste. In Düsseldorf trinkt man Alt, dunkel und herb, und wer dort Kölsch bestellt, hat sich als Tourist geoutet, bevor er den ersten Schluck genommen hat. In Bayern trinkt man Weißbier aus dem hohen Glas, mit Schaumkrone, und man stößt mit dem Boden der Gläser an, nicht mit dem Rand, weil man sonst die Krone zerstört und sich blamiert. In Berlin trinkt man die Weiße mit Schuss und tut so, als wäre grünes Bier das Normalste der Welt. Und im Ruhrgebiet trinkt man Pils, ehrlich und ohne Zeremoniell, weil man nach der Schicht keine Zeit für Zeremoniell hat.
+
+Dazu die Mischgetränke, die jede Region für sich beansprucht. Spezi in Bayern, Mezzo Mix von Coca-Cola, Cola-Mix anderswo, und in der DDR gab es Vita Cola und Mischungen, die man selbst machte, weil es das Fertige nicht gab. Wir Deutschen mischen, seit es Getränke gibt, und wir streiten über die Namen, seit es Regionen gibt. Das ist unsere Form von Vielfalt: ein Getränk, fünf Namen, und jeder ist überzeugt, dass die anderen es falsch nennen.
+
+Und dann die Getränke, die aus der Not kamen und blieben. Fassbrause, in der DDR und in Berlin getrunken, als es Bier nicht für alle gab oder nicht für Kinder und Fahrer, ein Getränk aus Malz und Kräutern, das nach Bier aussieht und nach Limonade schmeckt. Heute ist sie wieder da, in hippen Cafés, als Retro-Getränk, und die jungen Leute trinken sie, ohne zu wissen, dass ihre Großeltern sie aus Mangel tranken. So wird aus Not Mode. Das ist der Kreislauf der deutschen Küche in einem Glas.
+
+Afri-Cola mit der Werbung aus den sechziger Jahren, die so modern war, dass man sie heute noch kennt, und die mehr Koffein hatte als die Konkurrenz, was man schmeckte und feierte. Club-Mate, das Getränk der Programmierer und Nachtschwärmer, das schmeckt wie kalter Tee mit Ehrgeiz und das in Berlin erfunden wurde, beziehungsweise wiederentdeckt, wie man dort sagt. Und der Eierlikör, den die Oma im Schrank hatte, für Gäste, und den man heute im Schwedeneisbecher wiederfindet, Kapitel 12, wir erinnern uns.
+
+Und schließlich der Wein, bei dem wir Deutschen uns gern als Kenner geben und dann doch den lieblichen bestellen, weil er schmeckt. Riesling von der Mosel, trocken, ist Weltklasse, das sagen auch die Franzosen, wenn sie ehrlich sind. Aber die halbe Nation trinkt lieber süß und tut so, als wäre das eine Entscheidung und kein Geschmack. Das ist in Ordnung. Wein ist zum Trinken da, nicht zum Angeben. Wer das verstanden hat, hat mehr Ahnung als mancher Sommelier mit Krawatte.
+
 ## Meine Geschichte
 
 Ich habe einmal in München ein Alster bestellt. Ich bin Kölnerin, ich wusste es nicht besser, und der Kellner schaute mich an, als hätte ich gefragt, ob es hier auch Kölsch gibt. Er sagte: „Radler.“ Nur das. Ein Wort. Ich nickte und sagte: „Radler, bitte.“ Er brachte es, es war kalt und gut, und ich habe gelernt, dass man in Deutschland nicht einfach ein Getränk bestellt. Man bestellt eine Zugehörigkeit. Seitdem frage ich vorher, wie es hier heißt. Das ist keine Schwäche. Das ist Überlebensstrategie in einem Land, in dem ein falsches Wort für Bier-Limonade einen ganzen Biergarten gegen einen aufbringen kann.
+
+
+Und vergessen wir nicht die alkoholfreien Helden: die Apfelschorle, die es nur bei uns so gibt, halb Saft, halb Wasser, das Getränk aller Wanderungen und Kindergeburtstage. Ausländer schauen sie an und fragen, warum man Saft verdünnt. Wir sagen: Weil es so richtig ist. Und die Rhabarberschorle, sauer und rosa, die in den letzten Jahren überall aufgetaucht ist und so tut, als wäre sie schon immer da gewesen. Wir Deutschen erfinden Schorlen, wie andere Länder Cocktails erfinden, nur eben ohne Alkohol und mit dem Gefühl, etwas Gesundes zu tun. Das ist unsere Art von Genuss: halb Wasser, halb Freude, ganz vernünftig.
+
+
+Prost, Deutschland. Auf die Mischung, auf die Schorle, auf das Radler und die Spezi. Wir trinken, wie wir essen: ein bisschen von allem, gut gemischt, und am Ende schmeckt es nach uns.
 
 ## Restauranttipps zu diesem Kapitel
 

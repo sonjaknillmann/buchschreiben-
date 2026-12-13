@@ -32,9 +32,34 @@ Sie ist auch ein Stück Nachkriegsgeschichte, die man essen kann. Aus Mangel wur
 
 Und dann ist da der Streit Berlin gegen Ruhrgebiet, der eigentlich kein Streit über Wurst ist. Es ist ein Streit darüber, wer wir sind. Berlin, die Hauptstadt, die Erfinderin. Das Ruhrgebiet, der Pott, die Arbeiter, die sie zur Seele gemacht haben. Beide brauchen die Currywurst, um zu sagen: Wir waren da. Wir haben das gemacht. Das ist rührend, und es ist deutsch.
 
+
+## Die Wurst und ihre Verwandten
+
+Man muss sich einmal klarmachen, was für eine Karriere diese Wurst gemacht hat. Sie fing an einem Stand an, zwischen Trümmern, mit einer Sauce aus dem, was britische Soldaten übrig hatten. Sie endete in einem Museum in Berlin, das von 2009 bis 2018 am Deutschen Historischen Museum lief und in dem man auf einem Wurstsofa sitzen konnte. Ein Wurstsofa. In einem Land, das sonst für seine Ernsthaftigkeit bekannt ist. Das sagt mehr über uns als jede Rede zum Tag der Deutschen Einheit.
+
+Dazwischen liegt alles, was Deutschland ausmacht: die Imbissbude am Bahnhof, die Kantine, der Fußballabend, die Nacht nach der Party, der Mittag auf der Baustelle. Die Currywurst ist das einzige Gericht, das in jeder Lebenslage funktioniert. Sie ist kein Gericht für besondere Anlässe. Sie ist das Gericht für alle anderen Anlässe, und das sind die meisten.
+
+Und dann die Varianten, über die man sich streiten kann wie über Religion. Mit Darm oder ohne? In Berlin ist die Wurst ohne Darm der Klassiker, eine Brühwurst, die in der Sauce schwimmt wie in einem warmen Bad. Anderswo besteht man auf der Bratwurst mit Darm, die knackt, wenn man hineinbeißt. Geschnitten oder am Stück? Die einen sagen, geschnitten müsse sie sein, damit die Sauce überall hinkommt. Die anderen sagen, eine Wurst schneidet man nicht, eine Wurst beißt man. Und dann die Schärfe. Es gibt Imbisse, die mit Schärfegraden werben wie mit Auszeichnungen, bis hin zu Saucen, für die man unterschreiben muss, dass man weiß, was man tut. Das ist kein Essen mehr, das ist ein Mutbeweis mit Pommes. Männer bestellen das, um sich zu beweisen, und trinken danach Milch und tun so, als wäre nichts gewesen. Frauen bestellen, was ihnen schmeckt. Das ist der Unterschied, und er ist nicht klein.
+
+Dazu die Pommesfrage, die in Wahrheit eine Weltanschauungsfrage ist. Pommes rot-weiß, also Ketchup und Mayo, heißt im Ruhrgebiet Schranke, weil die beiden Saucen nebeneinander liegen wie die Farben einer Bahnschranke. In Berlin sagt man einfach Pommes mit Mayo und Ketchup und schaut den Ruhrgebietler an, als hätte er ein Gedicht vorgetragen. Und dann gibt es die Menschen, die Pommes nur mit Mayo essen, und die, die nur Ketchup nehmen, und die, die beides mischen, bis es rosa ist. Über diese Menschen wird in Familien nicht gesprochen. Man liebt sie trotzdem. Meistens.
+
+Und das Brötchen. In Berlin gehört zur Currywurst ein Brötchen, mit dem man die Sauce auftunkt, bis der Pappteller leer ist und man sich fragt, ob man noch eine bestellen soll. Das Brötchen ist kein Beilage, es ist ein Werkzeug. Wer es liegen lässt, hat das Prinzip nicht verstanden. Die Sauce ist das Gericht, die Wurst ist nur der Anlass. Das ist ein Satz, den man auf die Currywurst anwenden kann und auf ziemlich vieles im Leben.
+
+Es gibt sogar eine Currywurst mit Goldstaub, in einem Berliner Hotel, für Menschen, die zu viel Geld haben und zu wenig Geschmack. Und es gibt die Currywurst in der Kantine des Bundestages, wo Abgeordnete aller Parteien sie essen und sich wenigstens darin einig sind. Wenn Deutschland sich über nichts mehr einig ist, über die Currywurst ist es sich einig. Das ist keine Kleinigkeit. Das ist ein Fundament, aus Wurst und Ketchup, aber ein Fundament.
+
+Und im Ausland? In London gibt es deutsche Imbisse, die Currywurst verkaufen, an Heimwehkranke und an Briten, die neugierig sind. Die Briten, deren Soldaten einst das Currypulver mitbrachten, stehen jetzt in der Schlange für das, was Berlin daraus gemacht hat. Das ist Geschichte mit Augenzwinkern: Man gibt jemandem ein Gewürz, und siebzig Jahre später kauft man das Ergebnis zurück.
+
 ## Meine Geschichte
 
 Ich habe einmal in Berlin eine Currywurst gegessen und laut gesagt, im Ruhrgebiet sei die Sauce besser. Das war ein Fehler. Der Mann hinter der Theke schaute mich an, als hätte ich gerade die Mauer wieder aufbauen wollen. Er sagte nichts. Er gab mir die Wurst, mit extra Currypulver, und sagte: „Probieren Sie erst mal.“ Ich probierte. Sie war gut. Sehr gut. Ich sagte es nicht laut, aber ich nickte. Er nickte zurück. Das war unser Friedensvertrag. Später, im Ruhrgebiet, habe ich eine Currywurst mit Pommes Schranke gegessen und laut gesagt, in Berlin sei sie auch gut. Der Mann dort lachte nur und sagte: „Ja, aber unsere ist unsere.“ Damit war alles gesagt.
+
+
+Und noch etwas, das man über die Currywurst wissen muss: Sie ist demokratisch. Am Imbiss stehen der Bauarbeiter und der Banker in derselben Schlange, bestellen dasselbe und essen im Stehen, mit dem Holzpicker, ohne Tisch, ohne Rangordnung. Es gibt kein Gericht in Deutschland, das die Klassen so zuverlässig aufhebt wie eine Wurst mit Sauce für ein paar Euro. Der Anzug und der Blaumann, beide mit Currypulver am Ärmel. Das ist Gleichheit, die man essen kann, und sie schmeckt besser als jede Theorie darüber.
+
+Vielleicht ist das der tiefste Grund, warum wir sie lieben. Die Currywurst fragt nicht, wer du bist. Sie fragt nur: Mit Pommes oder mit Brötchen? Und Schärfe? Mehr will sie nicht wissen. In einem Land, das gern alles regelt, ist das eine Erleichterung. Eine Wurst, eine Sauce, ein Picker. Fertig. Manchmal ist das genug für ein ganzes Land.
+
+
+Sie bleibt, die Wurst. Regierungen kommen und gehen, Imbisse bleiben. Und solange es Menschen gibt, die im Stehen essen und dabei glücklich sind, wird es Currywurst geben. Mit allem, was dazugehört. Nur scharf muss man selbst entscheiden.
 
 ## Restauranttipps zu diesem Kapitel
 

@@ -14,17 +14,30 @@ Dann die Knödel. Tschechische Knödel sind keine Kartoffelknödel wie bei uns, 
 
 Und Trdelník, der süße Teigzylinder, den man in Prag an jeder Ecke bekommt, mit Zucker und Zimt, gefüllt mit Eis, fotografiert von Touristen aus aller Welt? Kommt aus der Slowakei, genauer aus Skalica, und war dort ein Festgebäck. In Prag wurde er zur Touristenfalle, so erfolgreich, dass viele Tschechen ihn inzwischen für Prager Tradition halten. Das ist der Döner-Effekt: Man verkauft etwas so lange an Fremde, bis man selbst glaubt, es sei eigenes.
 
+
+Ungarn hat außerdem eine Torte, die man kennen sollte: die Dobostorte, erfunden 1885 vom Budapester Konditor József Dobos. Schokoladenbuttercreme zwischen dünnen Biskuitböden, oben eine glänzende Karamellschicht, die nicht nur hübsch ist, sondern die Torte länger haltbar machte, in einer Zeit ohne Kühlschrank in jeder Küche. Dobos reiste mit seiner Torte durch Europa und verkaufte sie an Höfe. Das ist Konditorhandwerk als Exportgeschäft. In Deutschland kennen wir die Dobostorte kaum, wir haben unsere Schwarzwälder Kirschtorte, die übrigens auch jünger ist, als man denkt, aber das ist ein anderes Kapitel, das es in diesem Buch nicht gibt, weil wir Deutschen uns selbst nicht so gern entzaubern.
+
+Und der Tokajer, der süße Wein aus dem Nordosten Ungarns, war jahrhundertelang der Wein der Könige, „Wein der Könige, König der Weine“, wie es heißt. Ludwig XIV. soll ihn so genannt haben, ob er es wirklich sagte, weiß man nicht sicher, aber der Satz hat sich gehalten, weil er gut ist. Die edelsüßen Weine entstehen durch Botrytis, einen Pilz, der die Trauben schrumpfen lässt und den Zucker konzentriert. Man muss sich das vorstellen: Ein Pilz macht den Wein besser. In Deutschland würde man eine Kommission gründen. In Ungarn macht man Wein daraus und wird berühmt.
+
 ## Die Herkunft
 
 Die ungarische Küche ist eine Küche der Hirten und der Steppe. Gulyás war das Essen der Rinderhirten, gekocht im Kessel über offenem Feuer, mit Fleisch, Zwiebeln und Paprika, als die Paprika dann da war. Lángos, der frittierte Fladen mit Knoblauch und Käse, war das Brot der Armen, gebacken, wenn der Ofen heiß war. Heute isst man Lángos auf Märkten in ganz Deutschland und hält ihn für ungarisches Streetfood. Das ist er auch. Nur war er einmal Überleben.
 
 Die tschechische Küche ist eine Küche des Bieres und der Sauce. Tschechien trinkt mehr Bier pro Kopf als jedes andere Land der Welt, mehr als Deutschland, was wir nur ungern zugeben. Das Essen dazu ist deftig, weil Bier und leichte Küche sich nicht vertragen. Schweinebraten, Knödel, Sauerkraut: Das ist kein Gericht, das ist ein Programm. Und die Prager Restaurants servieren es den Touristen in Portionen, die für zwei reichen, weil Touristen das erwarten. Die Tschechen selbst essen mittags eine Suppe und ein Hauptgericht in der Kantine, für wenig Geld, und abends Brot mit Käse. Wie überall: Das Nationalgericht ist für Gäste, der Alltag ist einfacher.
 
+
+Zum Bier gehört in Tschechien auch der Schaum, und zwar als Wissenschaft. Es gibt verschiedene Arten, ein Bier zu zapfen: Hladinka mit ordentlicher Schaumkrone, Šnyt, ein kleines Bier mit viel Schaum, und Mlíko, fast nur Schaum, süß und cremig, das man schnell trinken muss. Wer in Prag ein Bier bestellt und nur auf die Flüssigkeit schaut, hat nichts verstanden. Der Schaum ist kein Fehler, er ist Teil des Getränks. In Deutschland würde man sich beschweren, das Glas sei nicht voll. In Tschechien würde man lächeln und erklären, dass es genau richtig ist. Beide haben recht, in ihrem Land.
+
+Und dann Utopenec, der „Ertrunkene“, eingelegte Wurst mit Zwiebeln und Paprika in Essigmarinade, die man in Prager Kneipen zum Bier isst. Und Nakládaný hermelín, eingelegter Käse mit Öl, Zwiebeln und Gewürzen. Das ist Kneipenessen, das nicht schön aussehen muss, weil es gut schmeckt und zum Bier passt. Wir Deutschen haben dafür den Strammen Max und die Soleier. Jede Kneipenkultur hat ihre eingelegten Wahrheiten.
+
 ## Das Original
 
 In Ungarn isst man Gulyás als Suppe, zum Mittag, mit Brot. Pörkölt, unser Gulasch, isst man mit Nockerln, kleinen Teigstücken, und saurer Sahne. Und man isst Paprika in allem, aber nicht immer scharf: Die ungarische Paprika ist oft mild und süß, das Feuer ist optional. Wer in Budapest „scharf wie in Ungarn“ erwartet, bekommt oft ein mildes, rotes, aromatisches Gericht und ist enttäuscht, weil er ein Klischee bestellt hat und Essen bekommen hat.
 
 In Tschechien isst man Knödel als Scheiben, Sauce als See, und dazu Bier, das so gut ist, dass man versteht, warum Tschechien das Bierland ist und nicht wir. Pilsner Urquell aus Pilsen ist das Original, nach dem alle Pils der Welt benannt sind. Wir Deutschen trinken Pils und denken, es sei unseres. Es ist tschechisch. Das tut weh, aber es ist wahr, und das Bier schmeckt trotzdem.
+
+
+Es gibt noch einen Grund, warum wir uns in Prag und Budapest so wohlfühlen: Die Städte sehen aus wie das Europa, das wir uns vorstellen, wenn wir Europa sagen. Altstädte, Brücken, Kaffeehäuser, in denen man stundenlang sitzen darf, ohne dass jemand die Rechnung bringt. Das Wiener Kaffeehaus hat Verwandte in Budapest und Prag, und sie alle sagen: Bleib sitzen. In Deutschland wird man nach dem zweiten Kaffee freundlich gefragt, ob es noch etwas sein darf, was übersetzt heißt: Geh. In Budapest bringt man dir die Zeitung. Das ist kein Serviceunterschied, das ist eine Lebensphilosophie, und sie schmeckt nach Kaffee und Kuchen.
 
 ## Die Psychologie dahinter
 
@@ -34,9 +47,15 @@ Dazu kommt der Preis. Budapest und Prag waren lange billig für Deutsche, und da
 
 Und dann ist da die Sehnsucht nach der Mitte Europas, nach einer Welt vor den Grenzen, in der Böhmen, Ungarn, Österreich und Deutschland eine Küche teilten. Der Knödel ist das Symbol dafür: Er gehört allen und keinem. Wie der Döner. Nur älter und mit Sauce.
 
+
+Und dann sind da die Kaffeehäuser in Budapest, das New York Café, das aussieht wie ein Palast, in dem man zufällig Kaffee bekommt, und die kleinen Konditoreien, in denen die Dobostorte in der Vitrine steht wie ein Schmuckstück. Wir Deutschen gehen ins Café, um Kaffee zu trinken. Die Ungarn gehen ins Café, um zu leben, zu lesen, zu reden, zu schreiben. Ganze Romane sind in Budapester Kaffeehäusern entstanden. Bei uns entstehen im Café nur Rechnungen. Das ist kein Vorwurf. Es ist nur ein Unterschied, den man schmeckt.
+
 ## Meine Geschichte
 
 Ich war einmal in Prag und habe Trdelník gekauft, mit Eis gefüllt, wie alle Touristen. Er war warm, süß und unhandlich, und ich habe ihn gegessen, während ich fotografiert wurde, ohne es zu merken. Später sagte mir eine Tschechin: „Das ist nicht von hier. Das ist für euch.“ Ich fühlte mich ertappt und gleichzeitig verstanden. Seitdem esse ich in Prag Knödel mit Sauce und Bier dazu, und Trdelník nur noch, wenn niemand schaut. Man darf Tourist sein. Man sollte nur wissen, wann man es ist.
+
+
+In Prag Vorsicht beim „Prager Schinken“ auf den Plätzen der Altstadt: Der wird dort in großen Stücken gegrillt und nach Gewicht verkauft, und die Rechnung kann so groß werden wie der Schinken. Das ist keine Tradition, das ist Touristenmathematik. Lieber in eine Kneipe abseits der Hauptstraße, wo das Bier noch wie Bier kostet und die Knödel wie Knödel schmecken. Die Regel aus diesem Buch gilt auch hier: Wo die Einheimischen essen, da isst man gut. Wo die Einheimischen nur arbeiten, da isst man teuer.
 
 ## Restauranttipps zu diesem Kapitel
 

@@ -12,6 +12,11 @@ Dann das Irish Stew, der irische Eintopf. Wir stellen uns vor: Lamm, Kartoffeln,
 
 Und Guinness. Das schwarze Bier aus Dublin, 1759 von Arthur Guinness gegründet, mit einem Pachtvertrag über 9.000 Jahre für die Brauerei. Neuntausend Jahre. Das ist kein Vertrag, das ist eine Weltanschauung. Wir Deutschen trinken Guinness im Irish Pub und warten, bis es sich gesetzt hat, weil man das so macht, und fühlen uns dabei sehr irisch. In Irland trinkt man es auch, nur ohne das Gefühl, etwas Besonderes zu tun. Es ist dort einfach Bier. Gutes Bier, aber Bier.
 
+
+Und dann der Afternoon Tea, den wir für uralte britische Tradition halten, mit Etagere, Gurkensandwiches ohne Rinde und Scones mit Clotted Cream. Die Geschichte dazu ist jünger, als man denkt: Anna, Duchess of Bedford, soll in den 1840er Jahren am späten Nachmittag Hunger bekommen haben, weil das Abendessen erst spät serviert wurde, und sich Tee mit Gebäck bringen lassen. Ob es genau so war, ist nicht restlos belegt, aber die Geschichte wird bis heute erzählt, weil sie so gut passt: Eine Erfindung aus Hunger zwischen den Mahlzeiten, die zur Institution wurde. In Deutschland haben wir dafür Kaffee und Kuchen um halb vier. Die Briten haben es nur eleganter verpackt und die Rinde abgeschnitten.
+
+Über die Scones streiten Devon und Cornwall bis heute: erst Marmelade, dann Cream, oder erst Cream, dann Marmelade. Das ist kein Witz, das ist eine Frage der regionalen Ehre. Königin Elizabeth soll, so wird berichtet, Marmelade zuerst bevorzugt haben. In einem Land, das über die Reihenfolge von Marmelade und Sahne streitet, ist Essen offenbar doch nicht egal. Es ist nur leiser als bei uns.
+
 ## Die Herkunft
 
 Die britische Küche, wie wir sie kennen, ist zu einem großen Teil eine Erfindung der Arbeiterklasse. Fish and Chips war das Essen der Fabrikarbeiter, billig, heiß, sättigend. Der Pie, die Pastete mit Fleisch, war das Essen der Bergleute. Das Full English Breakfast war das Frühstück derer, die den ganzen Tag körperlich arbeiteten und dafür Kalorien brauchten, keine Smoothies.
@@ -20,11 +25,21 @@ Und dann kamen die Einwanderer und machten die britische Küche zu dem, was sie 
 
 Irland ist anders. Irland ist Kartoffel. Die Kartoffel kam aus Amerika, wurde in Irland zum Grundnahrungsmittel, und als sie in den 1840er Jahren durch Fäule ausfiel, verhungerten über eine Million Menschen und Millionen wanderten aus. Die irische Küche trägt diese Geschichte in jedem Gericht: Soda Bread, das ohne Hefe auskommt, weil Hefe Geld kostete. Colcannon, Kartoffelbrei mit Kohl. Boxty, Kartoffelpuffer. Alles Kartoffel, alles Mangel, alles Überleben. Und heute, in Dublin, serviert man das in Restaurants mit Kerzen und nennt es Tradition. Das ist es auch. Nur war es einmal Not.
 
+
+Die Cornish Pasty aus Cornwall war das Mittagessen der Bergleute: Fleisch, Kartoffeln, Zwiebeln und Steckrübe in einer Teighülle, mit einem dicken Rand, den man mit schmutzigen Händen festhalten und danach wegwerfen konnte. Der Rand war der Griff. Das ist Ingenieurskunst, die man essen kann. Heute ist die Cornish Pasty geschützt, sie muss aus Cornwall kommen und bestimmte Zutaten enthalten, und in London steht man dafür Schlange. Aus dem Bergmannsessen wurde ein Souvenir, das man warm isst. Wie so oft: Erst Mangel, dann Tradition, dann Marketing.
+
+In Schottland gibt es Haggis, Schafsinnereien mit Hafermehl im Schafsmagen, serviert mit Neeps and Tatties, Steckrüben und Kartoffeln. Zu Burns Night im Januar wird der Haggis feierlich hereingetragen und mit einem Gedicht von Robert Burns angesprochen, bevor man ihn aufschneidet. Ein Land, das sein Nationalgericht mit Poesie begrüßt, kann nicht so schlecht kochen, wie wir behaupten. Es kocht nur anders, als wir es gewohnt sind, und es hat Humor dabei. Wer Haggis probiert hat, weiß: Er schmeckt nach Pfeffer, Hafer und Überraschung. Die Überraschung ist, dass er gut ist.
+
 ## Das Original
 
 Was essen Briten wirklich? Toast mit Bohnen, wenn es schnell gehen muss. Ein Sandwich zum Mittag, am Schreibtisch, ohne Scham. Sunday Roast am Sonntag, Braten mit Yorkshire Pudding, der übrigens kein Pudding ist, sondern ein gebackener Teig, der die Sauce aufnimmt. Und Tee. Immer Tee. Mit Milch, ohne Diskussion. Wer in Großbritannien Tee ohne Milch bestellt, wird angeschaut wie bei uns jemand, der Cappuccino nach dem Essen bestellt. Mit Mitleid und Routine.
 
 In Irland isst man Stew, Soda Bread mit Butter, und zum Frühstück ein Irish Breakfast, das dem englischen ähnelt, nur mit White Pudding dazu. Und man trinkt Guinness, langsam, in einem Pub, in dem die Musik live ist und niemand filmt. Das ist der Unterschied zu unserem Irish Pub in Köln: Dort filmt niemand, weil es nichts Besonderes ist. Es ist einfach Dienstag.
+
+
+Dazu kommt der Pub, den wir in Deutschland als Irish Pub nachgebaut haben, mit dunklem Holz, Guinness-Schild und Musik aus der Box. Der echte Pub in Großbritannien und Irland ist kein Themenrestaurant. Er ist Wohnzimmer des Viertels. Man geht hin, ohne sich zu verabreden, weil man weiß, wer da ist. Man bestellt an der Theke, man trägt sein Glas selbst zum Tisch, man wartet nicht auf Bedienung, weil es keine gibt und niemand eine vermisst. Für uns Deutsche, die im Restaurant sitzen und auf den Kellner warten wie auf eine Audienz, ist das eine Offenbarung: Man darf einfach aufstehen und sich selbst etwas holen. Das ist keine schlechte Servicekultur. Das ist Freiheit mit Zapfhahn.
+
+Und die Iren haben daraus eine Kunst gemacht: die Session, Musiker im Pub, die spielen, weil sie spielen wollen, nicht weil ein Programm es verlangt. Niemand klatscht nach jedem Stück wie im Konzert. Man redet, man trinkt, die Musik ist da wie das Wetter. In Köln würden wir dafür Eintritt nehmen und eine Garderobe. In Irland ist es Dienstag.
 
 ## Die Psychologie dahinter
 
@@ -35,6 +50,9 @@ Die Wahrheit ist: Die britische Küche ist ehrlich. Sie tut nicht so, als wäre 
 ## Meine Geschichte
 
 Ich war einmal in einem Irish Pub in Köln und habe Guinness bestellt, wie man das tut, mit dem Warten und dem Zuschauen, wie es sich setzt. Der Barkeeper, ein Ire, schaute mich an und sagte auf Deutsch: „In Dublin warten wir auch. Aber wir machen kein Gesicht dazu.“ Ich habe gelacht und das Bier getrunken, ohne Gesicht. Es schmeckte besser. Seitdem weiß ich: Das Geheimnis der irischen Küche ist, dass sie kein Geheimnis daraus macht. Man isst, man trinkt, man ist da. Der Rest ist Dekoration, und Dekoration ist für Touristen.
+
+
+Noch ein Hinweis zu den Bohnen beim Frühstück, weil Deutsche sie für britisch halten: Baked Beans in Tomatensauce kamen aus Amerika, die Firma Heinz brachte sie Ende des 19. Jahrhunderts nach Großbritannien, und dort wurden sie zum Frühstück. In Amerika isst man sie zum Barbecue. So wandern Gerichte: Sie kommen an, bleiben, und irgendwann schwört jeder, sie seien schon immer da gewesen. Wie der Döner in Berlin. Nur mit Bohnen und weniger Diskussion.
 
 ## Restauranttipps zu diesem Kapitel
 

@@ -34,9 +34,28 @@ Dazu kommt das Vertrauen in den Doktor. August Oetker war kein Koch, er war Wiss
 
 Und dann ist da die Nostalgie. Der Pudding aus der Tüte, der Tortenguss auf dem Erdbeerkuchen, die Backmischung für den Geburtstag. Das ist nicht nur Essen, das ist Biografie. Wer Jahrgang 1977 ist, ist mit Dr. Oetker groß geworden, ob er will oder nicht. Der Mann aus Bielefeld hat uns alle gefüttert. Man kann ihm dafür dankbar sein, auch wenn man heute lieber frisch kocht. Dankbarkeit und Kritik vertragen sich. In der Küche wie im Leben.
 
+
+## Die Tütchen und ihre Geschwister
+
+Dr. Oetker war nicht allein. Er hatte Geschwister, und sie hießen Maggi und Knorr. Maggi, die Würze in der braunen Flasche, erfunden 1886 von Julius Maggi in der Schweiz, der ein billiges Würzmittel für Arbeiterfamilien wollte und ein Produkt schuf, das in Deutschland zur Religion wurde. Maggi auf dem Ei, Maggi in der Suppe, Maggi auf allem, was nach mehr schmecken sollte. Es gibt Familien, in denen die Maggi-Flasche auf dem Tisch steht wie ein Familienmitglied, und wehe, sie ist leer. Knorr dagegen brachte die Tütensuppen, die Brühe im Würfel, die Sauce zum Anrühren. Zusammen mit Dr. Oetker bildeten sie die heilige Dreifaltigkeit der deutschen Küche: Oetker fürs Backen, Maggi fürs Würzen, Knorr für die Suppe. Wer mit diesen drei groß geworden ist, Jahrgang 1977 zum Beispiel, der hat eine Küche erlebt, in der Sicherheit aus der Tüte kam und Geschmack aus der Flasche.
+
+Und dann die Werbung, die uns erzogen hat. „Man nehme Dr. Oetker“, sagte die Stimme, und wir nahmen. Die Hausfrau im Werbespot, die lächelnd einen Kuchen aus dem Ofen holte, der immer gelang, während unsere eigenen Kuchen manchmal aussahen wie ein Unfall. Das war das Versprechen: Mit dem Doktor gelingt es auch dir. Und es stimmte meistens. Das ist der Grund, warum die Marke bis heute im Schrank steht, auch bei Menschen, die sonst alles frisch und bio kaufen. Beim Backpulver hört die Ideologie auf. Da zählt, dass der Kuchen aufgeht.
+
+Und die Tiefkühlpizza hat ihre eigene Geschichte weitergeschrieben. Aus der einen Pizza von 1970 wurde eine ganze Abteilung im Supermarkt, mit Sorten, die es in Italien nie geben wird: Pizza mit Gyros, Pizza mit Currywurst, Pizza mit allem, was der deutsche Gaumen sich wünscht und der italienische fürchtet. Wir haben die Pizza genommen und sie zu unserer gemacht, wie den Döner, wie die Carbonara. Die Tiefkühlpizza ist die ehrlichste Form davon: Sie tut nicht so, als käme sie aus Neapel. Sie kommt aus Bielefeld, aus der Truhe, und sie rettet Dienstagabende in der ganzen Republik.
+
+Dazu die Backmischungen, die es seit 1971 gibt und die eine Generation von Geburtstagskuchen gerettet haben. Mehl, Zucker, Backpulver, alles in der Packung, man gibt Eier und Butter dazu und tut so, als hätte man gebacken. Das ist keine Lüge, das ist Arbeitsteilung. Der Doktor hat abgemessen, wir haben gerührt. Zusammen sind wir ein Team, und der Kuchen gelingt, und die Gäste loben, und wir lächeln und sagen nichts. Das ist die deutsche Küche in ihrer ehrlichsten Form: ein bisschen Industrie, ein bisschen Stolz, und ein Kuchen, der aufgegangen ist.
+
 ## Meine Geschichte
 
 Ich habe einmal versucht, einen Kuchen ganz ohne Tütchen zu backen, so richtig von Hand, wie eine Frau, die weiß, was sie tut. Ich habe das Backpulver geschätzt. Geschätzt. Der Kuchen ging auf wie ein Luftballon und fiel dann in sich zusammen wie eine enttäuschte Hoffnung. Er schmeckte nach Mehl und nach einer Lektion. Seitdem steht bei mir Backin im Schrank, und ich schäme mich nicht dafür. Ich bin Kölnerin, Jahrgang 1977, ich habe Miracoli überlebt und Toast Hawaii geliebt. Ein Tütchen Backpulver wird mich nicht ruinieren. Es rettet mich. Jedes Mal, wenn Gäste kommen und ich so tue, als wäre Backen für mich das Natürlichste der Welt.
+
+
+Und dann der Erdbeerkuchen mit Tortenguss, der auf keinem deutschen Sommerfest fehlen darf. Biskuitboden, Erdbeeren, roter Guss aus der Tüte, der glänzt wie Lack und die Erdbeeren festhält wie ein Versprechen. Ohne den Guss wäre es nur Obst auf Kuchen. Mit ihm ist es ein Kunstwerk, das jede Oma und jede Mutter und inzwischen auch jeder Vater hinbekommt, weil der Doktor die Chemie übernommen hat. Man kann darüber lächeln. Man kann aber auch ein Stück essen und still sein. Der Guss hält nicht nur Erdbeeren. Er hält Erinnerungen.
+
+Das ist am Ende die Wahrheit über die Tütchenküche: Sie ist nicht das Gegenteil von Hausmannskost. Sie ist Hausmannskost, industrialisiert, abgemessen, in Tüten verpackt, damit sie auch dann gelingt, wenn die Oma nicht mehr da ist. Man darf sie kritisieren und trotzdem dankbar sein. Beides geht. In der Küche wie im Leben.
+
+
+Der Doktor aus Bielefeld hat uns nie verlassen. Er steht im Schrank, in kleinen Tütchen, und wartet. Und wenn der Kuchen gelingen muss, greifen wir zu ihm, wie unsere Mütter und Großmütter. Das ist keine Schwäche. Das ist Vertrauen, abgemessen für fünfhundert Gramm Mehl.
 
 ## Restauranttipps zu diesem Kapitel
 

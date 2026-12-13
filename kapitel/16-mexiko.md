@@ -34,9 +34,34 @@ Dazu kommt das Klischee: Mexiko als Land der Fiesta, der Musik, der Lebensfreude
 
 Die Köche an der Grenze wussten das. Sie kochten für Amerikaner, und später für uns, und sie gaben uns, was wir wollten: Käse, Größe, Schärfe mit Sicherheitsnetz. Das ist keine Verfälschung. Das ist Dienstleistung.
 
+
+## Was Mexiko wirklich isst
+
+Damit das klar ist: Die mexikanische Küche ist eine der großen Küchen der Welt. Die UNESCO hat sie 2010 als immaterielles Kulturerbe anerkannt, als eine der ersten Küchen überhaupt. Das ist kein Zufall. Mais, Bohnen, Chili, Tomate, Avocado, Kakao: Die halbe Weltküche stammt aus Mexiko, und wir merken es nicht einmal. Die Tomate auf unserer Pizza, die Kartoffel, die Schokolade, der Mais: Alles kam über den Atlantik, und wir haben es uns angeeignet, als wäre es immer schon unseres gewesen. Das ist Kolonialgeschichte, aber auch eine Erinnerung: Ohne Mexiko wäre unsere Küche ein trauriger Ort mit Kohl und Graupen.
+
+Und dann die Vielfalt, die wir auf einen Burrito reduzieren. In Oaxaca gibt es Mole negro, eine Sauce mit über zwanzig Zutaten, darunter Schokolade, die tagelang gekocht wird und bei Festen serviert wird wie bei uns der Sonntagsbraten. In Yucatán gibt es Cochinita Pibil, Schweinefleisch in Bananenblättern, langsam gegart, mit sauren Orangen. An der Küste gibt es Ceviche, rohen Fisch in Limettensaft. Und überall gibt es Tamales, Maismasse in Blättern gedämpft, gefüllt mit allem, was die Region hergibt. Das ist keine Küche, das ist ein Kontinent auf dem Teller.
+
+Und der Taco selbst, der echte, ist ein kleines Kunstwerk der Bescheidenheit. Eine Maistortilla, warm, weich, darauf Fleisch, Zwiebel, Koriander, Salsa, ein Spritzer Limette. Mehr nicht. Man isst ihn mit den Händen, im Stehen, und man bestellt den nächsten, bevor der erste weg ist. Ein Taco ist kein Gericht, er ist eine Einheit. Man zählt sie wie Münzen. Drei Tacos sind ein Anfang, fünf sind ein Mittagessen, und wer aufhört zu zählen, hat verstanden, worum es geht.
+
+Dazu die Salsas, die in Mexiko keine Dekoration sind, sondern eine Sprache. Salsa verde, grün und sauer, Salsa roja, rot und tief, und die scharfe, bei der der Verkäufer einen anschaut und fragt, ob man sicher sei. Man sagt ja, man ist Deutscher, man hat Stolz. Dann brennt es, und man trinkt etwas Süßes und lernt Demut. Schärfe ist in Mexiko kein Mutbeweis, sie ist Geschmack. Wer nur scharf schmeckt, hat nichts verstanden.
+
+Und der Tequila. Wir trinken ihn als Shot, mit Salz auf der Hand und Zitrone im Mund, als Mutprobe auf Partys, bei denen man sich hinterher nicht mehr an alles erinnert. In Mexiko trinkt man guten Tequila langsam, aus einem Glas, wie einen Cognac, und man weiß, dass er aus der blauen Agave kommt, aus Jalisco, und dass ein guter Tequila Jahre braucht. Salz und Zitrone sind für den schlechten. Das ist wie beim Wein: Wer ihn mit Cola mischt, sollte nicht über den Jahrgang sprechen.
+
+Und schließlich der Burrito, der Riese. In Nordmexiko gibt es Burritos, klein, mit einer Füllung, ehrlich. Der Burrito, den wir kennen, groß wie ein Unterarm, mit Reis, Bohnen, Fleisch, Käse, Salat, Guacamole und saurer Sahne, ist eine Erfindung aus San Francisco, aus dem Mission District, wo man alles in eine Tortilla wickelte, was satt macht. Das ist kein Verbrechen, das ist Kalifornien. Aber es ist eben nicht Mexiko. Es ist ein Sandwich in Tortillaform, und es wiegt so viel wie ein kleines Haustier.
+
+Das alles heißt nicht, dass wir keine Nachos mehr essen dürfen. Es heißt nur: Mexiko ist größer als unsere Vorstellung davon. Und wer einmal echte Tacos al Pastor an einem Stand in Mexiko-Stadt gegessen hat, nachts, mit Ananas vom Spieß, der weiß, dass die Weltküche nicht in der Käsesauce liegt. Sie liegt am Spieß, der sich dreht, wie in Berlin, wie in Puebla, wie überall, wo Menschen ankommen und kochen.
+
 ## Meine Geschichte
 
 Ich habe einmal in einem mexikanischen Restaurant in Köln Nachos mit Käsesauce bestellt und dem Kellner erklärt, das sei ja original mexikanisch. Er lächelte und sagte: „Original für Amerikaner. Aber gut, oder?“ Ich aß. Es war gut. Käse, Jalapeños, Tortilla-Chips, alles warm und salzig. Später habe ich gelernt, dass Nacho ein Mann war, der 1943 improvisieren musste. Seitdem esse ich Nachos mit Respekt. Nicht vor Mexiko. Vor Ignacio Anaya, der aus Resten ein Weltgericht gemacht hat, weil der Koch nicht da war und die Frauen Hunger hatten. Das ist die Geschichte dieses Buches in einem Teller.
+
+
+Und dann ist da noch die Guacamole, die wir aus der Packung kennen, grün und mild und mit einer Haltbarkeit, die Avocados von Natur aus nicht haben. Echte Guacamole wird frisch gemacht, Avocado, Limette, Zwiebel, Koriander, Salz, und sie wird braun, wenn man sie stehen lässt, weil sie ehrlich ist. Unsere Packungs-Guacamole bleibt grün, weil Chemie ihr hilft. Das ist der Unterschied zwischen Mexiko und dem Supermarkt in einer Schale: Das eine lebt, das andere hält sich.
+
+Ähnlich die Tortilla-Chips mit Käsesauce im Kino, die wir für mexikanisch halten, weil sie neben den Nachos stehen. Sie sind amerikanisches Kinoessen, erfunden für Menschen, die im Dunkeln essen und den Film nicht verpassen wollen. Mexiko hat damit so viel zu tun wie Popcorn mit Maisfeldern in Jalisco. Man darf sie essen. Man sollte nur nicht glauben, man sei kulinarisch in Mexiko gewesen, wenn man im Kino in Köln saß. Man war im Kino. Das ist auch schön. Es ist nur ein anderes Land.
+
+
+Mexiko verdient mehr als unsere Nachos. Aber unsere Nachos verdienen auch ihren Platz, als das, was sie sind: eine Erfindung an der Grenze, für hungrige Frauen, von einem Mann namens Nacho. Manchmal beginnt Weltküche genau so. Mit Resten und Hunger und einer Idee.
 
 ## Restauranttipps zu diesem Kapitel
 
