@@ -114,3 +114,13 @@ Gerichte und Fragen zum Recherchieren:
 - Jugoslawische Gastarbeiter brachten die Küche ab den sechziger Jahren nach Deutschland, Balkan-Grill war eine der ersten Gastarbeiterküchen
 - Sonjas eigene Geschichte: Weihnachten 2026 in Sarajevo und Mostar, Sarma bei Nanina Kuhinja, Japrak bei Kaldrma
 - Psychologie: Urlaub an der Adria, große Portionen, Fleisch als Fest, der Balkan als deutsches Sehnsuchts- und Klischeeland
+
+## Mexiko
+
+- Nachos: 1943 von Ignacio „Nacho“ Anaya in Piedras Negras erfunden, für amerikanische Offiziersfrauen
+- Caesar-Salat: Tijuana 1924, Caesar Cardini, italienischer Einwanderer, Prohibition
+- Tacos al Pastor: libanesische Einwanderer brachten Shawarma nach Puebla, daraus wurden Tacos árabes und später al Pastor mit Schwein, Maistortilla und Ananas – Verwandter des Döners
+- Chili con Carne: texanisch, nicht mexikanisch
+- Hartschalen-Tacos: US-Erfindung, in Mexiko sind Tacos weich und klein
+- Burrito: nordmexikanisch, in der Riesenform amerikanisch
+- Psychologie: Mexiko als deutsches Klischee aus Sombrero, Tequila und Schärfe, Tex-Mex als bequeme Version

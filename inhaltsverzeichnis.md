@@ -55,8 +55,8 @@ Herta Heuwer, Berlin 1949, Ketchup und Currypulver
 **Kapitel 15: Indien für Briten, Japan für Amerikaner**
 Chicken Tikka Masala aus Glasgow und California Roll aus Los Angeles
 
-**Kapitel 16: Tex-Mex und der Rest**
-Burrito, Nachos und was Mexiko davon hält
+**Kapitel 16: Mexiko, aber nicht Tex-Mex**
+Nachos, Burrito, Chili con Carne, Tacos al Pastor und was Mexiko davon hält
 
 **Kapitel 17: Erfindungen aus Mangel**
 Jägerschnitzel aus Jagdwurst, Soljanka und Grilletta aus der DDR

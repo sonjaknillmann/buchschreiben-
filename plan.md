@@ -30,7 +30,7 @@
 13. Chinesisch beim Imbiss – Glückskeks aus Amerika, Chop Suey, gebratene Nudeln, Psychologie des Fremden, das nicht zu fremd sein darf
 14. Currywurst – Herta Heuwer, Berlin 1949, Ketchup und Currypulver der Besatzungssoldaten
 15. Indien für Briten, Japan für Amerikaner – Chicken Tikka Masala aus Glasgow, California Roll aus Los Angeles, als Blick über den deutschen Tellerrand
-16. Tex-Mex und der Rest – Burrito, Nachos, was Mexiko davon hält
+16. Mexiko, aber nicht Tex-Mex – Nachos, Burrito, Chili con Carne, Tacos al Pastor
 15. Die DDR-Küche der Erfindungen – Jägerschnitzel aus Jagdwurst, Soljanka, Grilletta, Erfindungen aus Mangel
 18. Prost, Deutschland – Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss, Hugo
 19. Dr. Oetker und die Tütchenküche – Backin 1893, Puddingpulver, erste Tiefkühlpizza 1970, Psychologie der gelingsicheren Küche
