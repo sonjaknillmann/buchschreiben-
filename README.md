@@ -25,7 +25,7 @@ Jedes Kapitel klärt drei Fragen:
 
 ## Ton
 
-Trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu: lakonisch und ruhig erzählt, aber mit Biss, direkter Ansprache und satirischer Schärfe, wenn es um deutsche Selbsttäuschung geht. Nie belehrend, immer mit Augenzwinkern.
+Trocken witzig wie Torsten Sträter, mit einer Prise Serdar Somuncu: lakonisch und ruhig erzählt, aber mit Biss, direkter Ansprache und satirischer Schärfe, wenn es um deutsche Selbsttäuschung geht. Nie belehrend, immer mit Augenzwinkern. Ausdrücklich nicht wie Oliver Pocher: keine billigen Pointen auf Kosten anderer, kein Klamauk.
 
 ## Stand
 
