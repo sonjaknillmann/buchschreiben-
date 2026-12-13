@@ -73,3 +73,14 @@ Gerichte und Fragen zum Recherchieren:
 - Tapas: In Deutschland oft als Hauptgericht mit Brotkorb, in Spanien kleine Häppchen zum Getränk
 - Aioli: Bei uns oft Mayonnaise mit Knoblauch aus dem Eimer
 - Psychologie: Mallorca, Ballermann und die deutsche Urlaubsküche, Spanien als verlängertes Deutschland mit Sonne
+
+## Niederlande
+
+- Frikandel: moderne Form 1950er, Gerrit de Vries Dordrecht 1954 oder Jan Bekkers Deurne 1958, Erfinder umstritten
+- Kroket: französische Croquette, niederländische Rezepte ab etwa 1830, Snack seit 1945
+- Bitterballen: runde Kroket zum bittertje, dem Schnaps vor dem Essen, Name erst im 20. Jahrhundert belegt
+- Pommes Oorlog: Pommes mit Mayo, Erdnusssoße und Zwiebeln, Krieg auf dem Teller
+- Vla: Trinkpudding aus der Packung, gibt es so fast nur in den Niederlanden
+- Hagelslag: Schokostreusel aufs Butterbrot, Frühstück für Kinder und Erwachsene
+- Rijsttafel: niederländische Kolonialerfindung aus indonesischen Gerichten, bis zu 40 Schälchen, um Gäste zu beeindrucken
+- Psychologie: Snackwand, Automatenessen, Pragmatismus, alles frittiert und mit Soße, dazu koloniale Sehnsucht

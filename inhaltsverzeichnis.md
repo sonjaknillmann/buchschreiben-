@@ -22,40 +22,43 @@ Croissant aus Wien, Pommes aus Belgien, Flammkuchen aus dem Elsass und die deuts
 **Kapitel 4: Spanien ohne Sangria**
 Paella ohne Meeresfrüchte, Tapas, Aioli und was der Ballermann aus der spanischen Küche gemacht hat
 
-**Kapitel 5: Der Döner ist ein Berliner**
+**Kapitel 5: Niederlande, frittiert und mit Soße**
+Frikandel, Kroket, Bitterballen, Pommes Oorlog, Vla und die Rijsttafel aus der Kolonialzeit
+
+**Kapitel 6: Der Döner ist ein Berliner**
 Drehspieß aus Bursa, Döner im Brot aus Berlin, Kadir Nurman und die anderen Anwärter
 
-**Kapitel 6: Griechenland auf dem Teller**
+**Kapitel 7: Griechenland auf dem Teller**
 Gyrosteller mit Pommes, Tsatsiki und Ouzo aufs Haus
 
-**Kapitel 7: Toast Hawaii und die Ananas-Jahre**
+**Kapitel 8: Toast Hawaii und die Ananas-Jahre**
 Clemens Wilmenrod, Fernsehkoch und deutsche Nachkriegssehnsucht
 
-**Kapitel 8: Eis, das es nur bei uns gibt**
+**Kapitel 9: Eis, das es nur bei uns gibt**
 Spaghettieis aus Mannheim, Fürst-Pückler-Eis, Schwedeneisbecher und Softeis
 
-**Kapitel 9: Chinesisch beim Imbiss**
+**Kapitel 10: Chinesisch beim Imbiss**
 Glückskeks aus Amerika, Chop Suey und gebratene Nudeln
 
-**Kapitel 10: Currywurst**
+**Kapitel 11: Currywurst**
 Herta Heuwer, Berlin 1949, Ketchup und Currypulver
 
-**Kapitel 11: Indien für Briten, Japan für Amerikaner**
+**Kapitel 12: Indien für Briten, Japan für Amerikaner**
 Chicken Tikka Masala aus Glasgow und California Roll aus Los Angeles
 
-**Kapitel 12: Tex-Mex und der Rest**
+**Kapitel 13: Tex-Mex und der Rest**
 Burrito, Nachos und was Mexiko davon hält
 
-**Kapitel 13: Erfindungen aus Mangel**
+**Kapitel 14: Erfindungen aus Mangel**
 Jägerschnitzel aus Jagdwurst, Soljanka und Grilletta aus der DDR
 
-**Kapitel 14: Prost, Deutschland**
+**Kapitel 15: Prost, Deutschland**
 Spezi aus Augsburg, Radler aus Not, Berliner Weiße mit Schuss und Hugo
 
-**Kapitel 15: Dr. Oetker und die Tütchenküche**
+**Kapitel 16: Dr. Oetker und die Tütchenküche**
 Backin, Puddingpulver und die erste Tiefkühlpizza: Wie ein Apotheker aus Bielefeld die deutsche Küche standardisierte
 
-**Kapitel 16: Und trotzdem lecker**
+**Kapitel 17: Und trotzdem lecker**
 Warum die erfundenen Gerichte längst unsere eigene Küche sind
 
 **Anhang**
