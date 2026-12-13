@@ -34,7 +34,9 @@ Und genau deshalb verteidigen wir unsere Versionen so heftig. Wer sagt, Carbonar
 
 ## Meine Geschichte
 
-*Hier kommt Sonjas eigene Italien-Geschichte hin: der erste Urlaub, die erste Pizza, der Cappuccino zur falschen Zeit.*
+Ich habe in Italien einmal nach dem Abendessen einen Cappuccino bestellt. Es war spät, wir hatten gut gegessen, und ich dachte: Jetzt noch einen schönen Cappuccino, wie zu Hause um halb vier, nur eben um halb elf. Der Kellner schaute mich an, als hätte ich gefragt, ob er mir die Rechnung in Gedichtform bringen könne. Dann brachte er den Cappuccino. Er war ein Profi. Aber in seinem Blick stand alles: Diese Frau trinkt Frühstück zum Nachtisch.
+
+Ich habe ihn getrunken. Er war gut. Und ich habe mich ein bisschen geschämt, aber nur ein bisschen, denn Scham und Sahne vertragen sich schlecht. Seitdem bestelle ich in Italien Espresso nach dem Essen, klein und schwarz und ernst, und fühle mich dabei sehr erwachsen. Zu Hause trinke ich Cappuccino um halb vier zum Kuchen. Beides ist richtig. Man muss nur wissen, in welchem Land man gerade ist.
 
 ## Restaurant-Tipps zu diesem Kapitel
 

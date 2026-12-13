@@ -38,7 +38,11 @@ Und er erzählt die Geschichte der Menschen, die ihn erfunden haben, besser als 
 
 ## Meine Geschichte
 
-*Hier kommt Sonjas eigene Döner-Geschichte hin: der erste Döner, der beste, der um drei Uhr nachts, der in Köln.*
+Mein erster Döner war eine Enttäuschung. Nicht wegen des Döners. Wegen mir. Ich hatte mir vorgestellt, das sei jetzt wie in der Türkei, exotisch, fremd, ein bisschen gefährlich. Dann stand ich in Köln vor einem Imbiss, der Mann hinter der Theke fragte „Mit allem und scharf?“, und ich nickte wie jemand, der genau weiß, was er tut. Ich wusste gar nichts. Ich wusste nur: Alle sagen Ja, also sage ich auch Ja. Das ist in Deutschland eine Überlebensstrategie.
+
+Der Döner war riesig. Er war größer als mein Kopf und deutlich besser organisiert. Oben Salat, unten Fleisch, dazwischen eine Sauce, die mir bis zum Ellenbogen lief. Ich aß ihn im Stehen, mit der Würde eines Menschen, der gerade von seinem Essen besiegt wird, und dachte: Das ist also die Türkei. Später habe ich gelernt: Das war Berlin. Aber in dem Moment war es mir egal. Es war warm, es war scharf, es war zu viel, und es war genau richtig.
+
+Seitdem bestelle ich immer mit allem und scharf. Nicht, weil ich es so am liebsten mag. Sondern weil ich einmal Ja gesagt habe und jetzt dabei bleibe. So entstehen Traditionen.
 
 ## Restauranttipps
 

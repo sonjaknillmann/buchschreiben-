@@ -96,3 +96,5 @@
 - Geschrieben wird in GitHub (Repository buchschreiben-), dort liegen alle Kapitel, Notizen und der Plan
 - Übertragen wird danach zu Canva: Buchcover, Präsentation, Social-Media-Posts und später das Layout
 - Nichts wird veröffentlicht ohne Sonjas ausdrückliches Ja
+
+- Sonjas persönliche Geschichten werden auf ihren Wunsch witzig erfunden, da sie keine eigenen Erfahrungen zu den Themen hat (2026-12-13)
